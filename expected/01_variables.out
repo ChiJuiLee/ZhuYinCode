@@ -1,0 +1,12 @@
+ZhuYinCode Fruit Shop true null
+plus: 17
+minus: 7
+times: 60
+divide: 2.4
+exact divide: 3
+mod: 2
+precedence: 14 20
+negative: -10
+total price: 42.5
+after update: 10 15
+ZhuYinCode Fruit Shop has 10 apples

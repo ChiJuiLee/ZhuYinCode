@@ -1,0 +1,10 @@
+ㄓㄨˋ Example 10 (new syntax): the tone changes the meaning
+ㄓㄨˋ ㄐㄧㄚ = plus        ㄐㄧㄚˇ = false
+ㄧㄣˋㄔㄨ 3 ㄐㄧㄚ 4
+ㄧㄣˋㄔㄨ ㄐㄧㄚˇ
+ㄓㄨˋ ㄐㄧㄢˇ = minus       ㄐㄧㄢˋ = keys of a dict
+ㄧㄣˋㄔㄨ 10 ㄐㄧㄢˇ 3
+ㄧㄣˋㄔㄨ ㄐㄧㄢˋ({"a": 1, "b": 2})
+ㄓㄨˋ ㄕㄜˋㄨㄟˊ = assign   ㄉㄥˇㄩˊ = equal (compare)
+ㄓㄥˇㄕㄨˋ x ㄕㄜˋㄨㄟˊ 5
+ㄧㄣˋㄔㄨ x ㄉㄥˇㄩˊ 5

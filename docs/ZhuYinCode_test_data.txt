@@ -1,0 +1,708 @@
+﻿ZhuYinCode - Test Data
+
+How to use: copy a block under [Input Code], run "python paste_demo.py",
+paste it, type RUN on a new line and press Enter. The result should match [Output].
+
+
+PART 1: DEMO (short examples for the presentation)
+============================================================
+
+------------------------------------------------------------
+Example 1: Hello World + Variables
+File: demo/01_hello.zyc
+------------------------------------------------------------
+[Input Code]
+ㄓㄨˋ Example 1: Hello World + Variables
+ㄧㄣˋㄔㄨ "Hello World!"
+ㄓㄥˇㄕㄨˋ x ㄕㄜˋㄨㄟˊ 10
+ㄒㄧㄠˇㄕㄨˋ pi ㄕㄜˋㄨㄟˊ 3.14
+ㄗˋㄔㄨㄢˋ name ㄕㄜˋㄨㄟˊ "ZhuYinCode"
+ㄅㄨˋㄌㄧㄣˊ ok ㄕㄜˋㄨㄟˊ ㄓㄣ
+ㄧㄣˋㄔㄨ x, pi, name, ok
+
+[Output]
+>> Hello World!
+>> 10 3.14 ZhuYinCode true
+
+
+------------------------------------------------------------
+Example 2: Basic Arithmetic
+File: demo/02_arithmetic.zyc
+------------------------------------------------------------
+[Input Code]
+ㄓㄨˋ Example 2: Basic Arithmetic
+ㄓㄥˇㄕㄨˋ x ㄕㄜˋㄨㄟˊ 10
+ㄓㄥˇㄕㄨˋ y ㄕㄜˋㄨㄟˊ 5
+ㄧㄣˋㄔㄨ x ㄐㄧㄚ y
+ㄧㄣˋㄔㄨ x ㄐㄧㄢˇ y
+ㄧㄣˋㄔㄨ x ㄔㄥˊ y
+ㄧㄣˋㄔㄨ x ㄔㄨˊ 4
+ㄧㄣˋㄔㄨ x ㄩˊㄕㄨˋ 3
+ㄧㄣˋㄔㄨ (x ㄐㄧㄚ y) ㄔㄥˊ 2
+
+[Output]
+>> 15
+>> 5
+>> 50
+>> 2.5
+>> 1
+>> 30
+
+
+------------------------------------------------------------
+Example 3: If / Then / Else (nested)
+File: demo/03_if_else.zyc
+------------------------------------------------------------
+[Input Code]
+ㄓㄨˋ Example 3: If / Then / Else (nested)
+ㄓㄥˇㄕㄨˋ score ㄕㄜˋㄨㄟˊ 85
+ㄖㄨˊㄍㄨㄛˇ score ㄉㄚˋㄩˊㄉㄥˇㄩˊ 60 ㄐㄧㄡˋ
+    ㄧㄣˋㄔㄨ "pass"
+    ㄖㄨˊㄍㄨㄛˇ score ㄉㄚˋㄩˊㄉㄥˇㄩˊ 90 ㄐㄧㄡˋ
+        ㄧㄣˋㄔㄨ "excellent"
+    ㄈㄡˇㄗㄜˊ
+        ㄧㄣˋㄔㄨ "good"
+    ㄐㄧㄝˊㄕㄨˋ
+ㄈㄡˇㄗㄜˊ
+    ㄧㄣˋㄔㄨ "fail"
+ㄐㄧㄝˊㄕㄨˋ
+
+[Output]
+>> pass
+>> good
+
+
+------------------------------------------------------------
+Example 4: While Loop
+File: demo/04_while.zyc
+------------------------------------------------------------
+[Input Code]
+ㄓㄨˋ Example 4: While Loop
+ㄓㄥˇㄕㄨˋ i ㄕㄜˋㄨㄟˊ 3
+ㄉㄤ i ㄉㄚˋㄩˊ 0 ㄕˊ
+    ㄧㄣˋㄔㄨ i
+    i ㄕㄜˋㄨㄟˊ i ㄐㄧㄢˇ 1
+ㄐㄧㄝˊㄕㄨˋ
+ㄧㄣˋㄔㄨ "Liftoff!"
+
+[Output]
+>> 3
+>> 2
+>> 1
+>> Liftoff!
+
+
+------------------------------------------------------------
+Example 5: For Loop - odd numbers from 1 to 5
+File: demo/05_for.zyc
+------------------------------------------------------------
+[Input Code]
+ㄓㄨˋ Example 5: For Loop - odd numbers from 1 to 5
+ㄧㄣˋㄔㄨ "Filtering Odd Numbers (1~5):"
+ㄘㄨㄥˊ i ㄕㄜˋㄨㄟˊ 1 ㄉㄠˋ 5
+    ㄖㄨˊㄍㄨㄛˇ i ㄩˊㄕㄨˋ 2 ㄉㄥˇㄩˊ 1 ㄐㄧㄡˋ
+        ㄧㄣˋㄔㄨ "Odd Number Found:", i
+    ㄐㄧㄝˊㄕㄨˋ
+ㄐㄧㄝˊㄕㄨˋ
+
+[Output]
+>> Filtering Odd Numbers (1~5):
+>> Odd Number Found: 1
+>> Odd Number Found: 3
+>> Odd Number Found: 5
+
+
+------------------------------------------------------------
+Example 6: Comments (line, end-of-line, block)
+File: demo/06_comments.zyc
+------------------------------------------------------------
+[Input Code]
+ㄓㄨˋ Example 6: Comments (line, end-of-line, block)
+ㄓㄨˋㄎㄞ
+    Block comment: nothing in here runs
+    ㄧㄣˋㄔㄨ "you cannot see me"
+ㄓㄨˋㄍㄨㄢ
+ㄧㄣˋㄔㄨ "you can see me"    ㄓㄨˋ end-of-line comment
+
+[Output]
+>> you can see me
+
+
+------------------------------------------------------------
+Example 7 (new feature): Array (list)
+File: demo/07_array.zyc
+------------------------------------------------------------
+[Input Code]
+ㄓㄨˋ Example 7 (new feature): Array (list)
+ㄌㄧㄝˋㄅㄧㄠˇ scores ㄕㄜˋㄨㄟˊ [88, 92, 75]
+ㄐㄧㄚㄖㄨˋ(scores, 100)
+ㄧㄣˋㄔㄨ scores
+ㄧㄣˋㄔㄨ "First:", scores[0]
+ㄧㄣˋㄔㄨ "Sorted:", ㄆㄞˊㄒㄩˋ(scores)
+ㄧㄣˋㄔㄨ "Sum:", ㄗㄨㄥˇㄏㄜˊ(scores)
+
+[Output]
+>> [88, 92, 75, 100]
+>> First: 88
+>> Sorted: [75, 88, 92, 100]
+>> Sum: 355
+
+
+------------------------------------------------------------
+Example 8 (new feature): Dictionary
+File: demo/08_dictionary.zyc
+------------------------------------------------------------
+[Input Code]
+ㄓㄨˋ Example 8 (new feature): Dictionary
+ㄗˋㄉㄧㄢˇ prices ㄕㄜˋㄨㄟˊ {"bubble tea": 60, "black tea": 30}
+prices["green tea"] ㄕㄜˋㄨㄟˊ 25
+prices["bubble tea"] ㄕㄜˋㄨㄟˊ prices["bubble tea"] ㄐㄧㄚ 5
+ㄧㄣˋㄔㄨ prices
+ㄧㄣˋㄔㄨ "Has black tea?", prices ㄅㄠㄏㄢˊ "black tea"
+ㄧㄣˋㄔㄨ "Menu:", ㄐㄧㄢˋ(prices)
+
+[Output]
+>> {"bubble tea": 65, "black tea": 30, "green tea": 25}
+>> Has black tea? true
+>> Menu: ["bubble tea", "black tea", "green tea"]
+
+
+------------------------------------------------------------
+Example 9 (new feature): Set - no duplicates
+File: demo/09_set.zyc
+------------------------------------------------------------
+[Input Code]
+ㄓㄨˋ Example 9 (new feature): Set - no duplicates
+ㄐㄧˊㄏㄜˊ tags ㄕㄜˋㄨㄟˊ ["red", "blue", "red", "green", "blue"]
+ㄧㄣˋㄔㄨ tags, "size:", ㄔㄤˊㄉㄨˋ(tags)
+ㄐㄧㄚㄖㄨˋ(tags, "red")
+ㄐㄧㄚㄖㄨˋ(tags, "pink")
+ㄧㄣˋㄔㄨ tags
+ㄧㄣˋㄔㄨ "has blue?", tags ㄅㄠㄏㄢˊ "blue"
+ㄐㄧˊㄏㄜˊ a ㄕㄜˋㄨㄟˊ {1, 2, 3}
+ㄐㄧˊㄏㄜˊ b ㄕㄜˋㄨㄟˊ {2, 3, 4}
+ㄧㄣˋㄔㄨ "union:", a ㄐㄧㄚ b
+ㄧㄣˋㄔㄨ "intersection:", a ㄔㄥˊ b
+ㄧㄣˋㄔㄨ "difference:", a ㄐㄧㄢˇ b
+
+[Output]
+>> {"blue", "green", "red"} size: 3
+>> {"blue", "green", "pink", "red"}
+>> has blue? true
+>> union: {1, 2, 3, 4}
+>> intersection: {2, 3}
+>> difference: {1}
+
+
+------------------------------------------------------------
+Example 10 (new syntax): the tone changes the meaning
+File: demo/10_tone.zyc
+------------------------------------------------------------
+[Input Code]
+ㄓㄨˋ Example 10 (new syntax): the tone changes the meaning
+ㄓㄨˋ ㄐㄧㄚ = plus        ㄐㄧㄚˇ = false
+ㄧㄣˋㄔㄨ 3 ㄐㄧㄚ 4
+ㄧㄣˋㄔㄨ ㄐㄧㄚˇ
+ㄓㄨˋ ㄐㄧㄢˇ = minus       ㄐㄧㄢˋ = keys of a dict
+ㄧㄣˋㄔㄨ 10 ㄐㄧㄢˇ 3
+ㄧㄣˋㄔㄨ ㄐㄧㄢˋ({"a": 1, "b": 2})
+ㄓㄨˋ ㄕㄜˋㄨㄟˊ = assign   ㄉㄥˇㄩˊ = equal (compare)
+ㄓㄥˇㄕㄨˋ x ㄕㄜˋㄨㄟˊ 5
+ㄧㄣˋㄔㄨ x ㄉㄥˇㄩˊ 5
+
+[Output]
+>> 7
+>> false
+>> 7
+>> ["a", "b"]
+>> true
+
+
+------------------------------------------------------------
+Example 11 (new feature): wrong tone -> the compiler suggests a fix
+File: demo/11_tone_error.zyc
+------------------------------------------------------------
+[Input Code]
+ㄓㄨˋ Example 11 (new feature): wrong tone -> the compiler suggests a fix
+ㄧㄣˋㄔㄨ "this line is fine"
+ㄧㄣˋㄔㄨˋ "print typed with the wrong tone"
+
+[Output]
+>> ✘ Syntax Error (line 3): unknown word "ㄧㄣˋㄔㄨˋ". Did you mean ㄧㄣˋㄔㄨ (print)? Check the tone!
+>>     3 | ㄧㄣˋㄔㄨˋ "print typed with the wrong tone"
+
+
+------------------------------------------------------------
+Example 12 (new feature): full-width symbols from a Zhuyin keyboard also work
+File: demo/12_fullwidth.zyc
+------------------------------------------------------------
+[Input Code]
+ㄓㄨˋ Example 12 (new feature): full-width symbols from a Zhuyin keyboard also work
+ㄌㄧㄝˋㄅㄧㄠˇ nums ㄕㄜˋㄨㄟˊ ［1，2，3］
+ㄧㄣˋㄔㄨ "sum is"，（nums［0］ ㄐㄧㄚ nums［2］） ㄔㄥˊ ２
+
+[Output]
+>> sum is 8
+
+
+PART 2: FULL EXAMPLES (basic features, array, dictionary, set, showcase)
+============================================================
+
+------------------------------------------------------------
+===== Example 1: variables, arithmetic, comments, print =====
+File: examples/01_variables.zyc
+------------------------------------------------------------
+[Input Code]
+ㄓㄨˋ ===== Example 1: variables, arithmetic, comments, print =====
+ㄓㄨˋㄎㄞ
+    Block comment: nothing in here runs.
+    ㄧㄣˋㄔㄨ "you cannot see me"
+ㄓㄨˋㄍㄨㄢ
+
+ㄓㄥˇㄕㄨˋ apples ㄕㄜˋㄨㄟˊ 12
+ㄓㄥˇㄕㄨˋ bananas ㄕㄜˋㄨㄟˊ 5
+ㄒㄧㄠˇㄕㄨˋ unit_price ㄕㄜˋㄨㄟˊ 2.5
+ㄗˋㄔㄨㄢˋ shop_name ㄕㄜˋㄨㄟˊ 「ZhuYinCode Fruit Shop」
+ㄅㄨˋㄌㄧㄣˊ is_open ㄕㄜˋㄨㄟˊ ㄓㄣ
+ㄅㄧㄢˋㄕㄨˋ note            ㄓㄨˋ no initial value -> null
+
+ㄧㄣˋㄔㄨ shop_name, is_open, note
+ㄧㄣˋㄔㄨ "plus:", apples ㄐㄧㄚ bananas
+ㄧㄣˋㄔㄨ "minus:", apples ㄐㄧㄢˇ bananas
+ㄧㄣˋㄔㄨ "times:", apples ㄔㄥˊ bananas
+ㄧㄣˋㄔㄨ "divide:", apples ㄔㄨˊ bananas
+ㄧㄣˋㄔㄨ "exact divide:", apples ㄔㄨˊ 4
+ㄧㄣˋㄔㄨ "mod:", apples ㄩˊㄕㄨˋ bananas
+ㄧㄣˋㄔㄨ "precedence:", 2 ㄐㄧㄚ 3 ㄔㄥˊ 4, (2 ㄐㄧㄚ 3) ㄔㄥˊ 4
+ㄧㄣˋㄔㄨ "negative:", ㄈㄨˋ apples ㄐㄧㄚ 2
+ㄧㄣˋㄔㄨ "total price:", (apples ㄐㄧㄚ bananas) ㄔㄥˊ unit_price
+
+ㄓㄨˋ update variables
+apples ㄕㄜˋㄨㄟˊ apples ㄐㄧㄢˇ 2
+bananas ㄕㄜˋㄨㄟˊ bananas ㄐㄧㄚ 10
+ㄧㄣˋㄔㄨ "after update:", apples, bananas
+ㄧㄣˋㄔㄨ shop_name ㄐㄧㄚ " has " ㄐㄧㄚ apples ㄐㄧㄚ " apples"
+
+[Output]
+>> ZhuYinCode Fruit Shop true null
+>> plus: 17
+>> minus: 7
+>> times: 60
+>> divide: 2.4
+>> exact divide: 3
+>> mod: 2
+>> precedence: 14 20
+>> negative: -10
+>> total price: 42.5
+>> after update: 10 15
+>> ZhuYinCode Fruit Shop has 10 apples
+
+
+------------------------------------------------------------
+===== Example 2: ㄖㄨˊㄍㄨㄛˇ (if) ... ㄐㄧㄡˋ (then) ... ㄈㄡˇㄗㄜˊ (else) ... ㄐㄧㄝˊㄕㄨˋ (end) =====
+File: examples/02_conditions.zyc
+------------------------------------------------------------
+[Input Code]
+ㄓㄨˋ ===== Example 2: ㄖㄨˊㄍㄨㄛˇ (if) ... ㄐㄧㄡˋ (then) ... ㄈㄡˇㄗㄜˊ (else) ... ㄐㄧㄝˊㄕㄨˋ (end) =====
+
+ㄓㄥˇㄕㄨˋ score ㄕㄜˋㄨㄟˊ 85
+ㄖㄨˊㄍㄨㄛˇ score ㄉㄚˋㄩˊㄉㄥˇㄩˊ 60 ㄐㄧㄡˋ
+    ㄧㄣˋㄔㄨ score, "points: pass"
+ㄈㄡˇㄗㄜˊ
+    ㄧㄣˋㄔㄨ score, "points: fail"
+ㄐㄧㄝˊㄕㄨˋ
+
+ㄓㄨˋ grade A / B / C with nested if
+score ㄕㄜˋㄨㄟˊ 72
+ㄖㄨˊㄍㄨㄛˇ score ㄉㄚˋㄩˊㄉㄥˇㄩˊ 90 ㄐㄧㄡˋ
+    ㄧㄣˋㄔㄨ score, "-> A"
+ㄈㄡˇㄗㄜˊ
+    ㄖㄨˊㄍㄨㄛˇ score ㄉㄚˋㄩˊㄉㄥˇㄩˊ 70 ㄐㄧㄡˋ
+        ㄧㄣˋㄔㄨ score, "-> B"
+    ㄈㄡˇㄗㄜˊ
+        ㄧㄣˋㄔㄨ score, "-> C"
+    ㄐㄧㄝˊㄕㄨˋ
+ㄐㄧㄝˊㄕㄨˋ
+
+ㄓㄨˋ leap year with nested if
+ㄓㄥˇㄕㄨˋ year ㄕㄜˋㄨㄟˊ 2024
+ㄖㄨˊㄍㄨㄛˇ year ㄩˊㄕㄨˋ 4 ㄉㄥˇㄩˊ 0 ㄐㄧㄡˋ
+    ㄖㄨˊㄍㄨㄛˇ year ㄩˊㄕㄨˋ 100 ㄅㄨˋㄉㄥˇㄩˊ 0 ㄐㄧㄡˋ
+        ㄧㄣˋㄔㄨ year, "is a leap year"
+    ㄈㄡˇㄗㄜˊ
+        ㄖㄨˊㄍㄨㄛˇ year ㄩˊㄕㄨˋ 400 ㄉㄥˇㄩˊ 0 ㄐㄧㄡˋ
+            ㄧㄣˋㄔㄨ year, "is a leap year"
+        ㄈㄡˇㄗㄜˊ
+            ㄧㄣˋㄔㄨ year, "is not a leap year"
+        ㄐㄧㄝˊㄕㄨˋ
+    ㄐㄧㄝˊㄕㄨˋ
+ㄈㄡˇㄗㄜˊ
+    ㄧㄣˋㄔㄨ year, "is not a leap year"
+ㄐㄧㄝˊㄕㄨˋ
+
+ㄓㄨˋ comparison words: ㄉㄚˋㄩˊ (>)  ㄒㄧㄠˇㄩˊ (<)  ㄉㄥˇㄩˊ (==)  ㄅㄨˋㄉㄥˇㄩˊ (!=)
+ㄓㄥˇㄕㄨˋ a ㄕㄜˋㄨㄟˊ 7
+ㄓㄥˇㄕㄨˋ b ㄕㄜˋㄨㄟˊ 9
+ㄖㄨˊㄍㄨㄛˇ a ㄒㄧㄠˇㄩˊ b ㄐㄧㄡˋ
+    ㄧㄣˋㄔㄨ "a is less than b"
+ㄐㄧㄝˊㄕㄨˋ
+
+[Output]
+>> 85 points: pass
+>> 72 -> B
+>> 2024 is a leap year
+>> a is less than b
+
+
+------------------------------------------------------------
+===== Example 3: loops =====
+File: examples/03_loops.zyc
+------------------------------------------------------------
+[Input Code]
+ㄓㄨˋ ===== Example 3: loops =====
+
+ㄓㄨˋ while loop: ㄉㄤ (while) condition ㄕˊ (do) ... ㄐㄧㄝˊㄕㄨˋ (end)
+ㄓㄥˇㄕㄨˋ count ㄕㄜˋㄨㄟˊ 1
+ㄓㄥˇㄕㄨˋ total ㄕㄜˋㄨㄟˊ 0
+ㄉㄤ count ㄒㄧㄠˇㄩˊㄉㄥˇㄩˊ 10 ㄕˊ
+    total ㄕㄜˋㄨㄟˊ total ㄐㄧㄚ count
+    count ㄕㄜˋㄨㄟˊ count ㄐㄧㄚ 1
+ㄐㄧㄝˊㄕㄨˋ
+ㄧㄣˋㄔㄨ "1 + 2 + ... + 10 =", total
+
+ㄓㄨˋ for loop: ㄘㄨㄥˊ (for) i ㄕㄜˋㄨㄟˊ (assign) 1 ㄉㄠˋ (to) 3
+ㄘㄨㄥˊ i ㄕㄜˋㄨㄟˊ 1 ㄉㄠˋ 3
+    ㄧㄣˋㄔㄨ "round", i
+ㄐㄧㄝˊㄕㄨˋ
+
+ㄓㄨˋ nested loops: multiplication table (first 3 rows)
+ㄘㄨㄥˊ row ㄕㄜˋㄨㄟˊ 1 ㄉㄠˋ 3
+    ㄗˋㄔㄨㄢˋ line ㄕㄜˋㄨㄟˊ ""
+    ㄘㄨㄥˊ col ㄕㄜˋㄨㄟˊ 1 ㄉㄠˋ 3
+        line ㄕㄜˋㄨㄟˊ line ㄐㄧㄚ row ㄐㄧㄚ "x" ㄐㄧㄚ col ㄐㄧㄚ "=" ㄐㄧㄚ row ㄔㄥˊ col ㄐㄧㄚ "  "
+    ㄐㄧㄝˊㄕㄨˋ
+    ㄧㄣˋㄔㄨ line
+ㄐㄧㄝˊㄕㄨˋ
+
+ㄓㄨˋ Fibonacci (while loop)
+ㄓㄥˇㄕㄨˋ a ㄕㄜˋㄨㄟˊ 0
+ㄓㄥˇㄕㄨˋ b ㄕㄜˋㄨㄟˊ 1
+ㄓㄥˇㄕㄨˋ c ㄕㄜˋㄨㄟˊ 0
+ㄗˋㄔㄨㄢˋ sequence ㄕㄜˋㄨㄟˊ ""
+ㄘㄨㄥˊ k ㄕㄜˋㄨㄟˊ 1 ㄉㄠˋ 10
+    sequence ㄕㄜˋㄨㄟˊ sequence ㄐㄧㄚ a ㄐㄧㄚ " "
+    c ㄕㄜˋㄨㄟˊ a ㄐㄧㄚ b
+    a ㄕㄜˋㄨㄟˊ b
+    b ㄕㄜˋㄨㄟˊ c
+ㄐㄧㄝˊㄕㄨˋ
+ㄧㄣˋㄔㄨ "Fibonacci: " ㄐㄧㄚ sequence
+
+[Output]
+>> 1 + 2 + ... + 10 = 55
+>> round 1
+>> round 2
+>> round 3
+>> 1x1=1  1x2=2  1x3=3  
+>> 2x1=2  2x2=4  2x3=6  
+>> 3x1=3  3x2=6  3x3=9  
+>> Fibonacci: 0 1 1 2 3 5 8 13 21 34 
+
+
+------------------------------------------------------------
+===== Example 4 (new feature 1): array / list ㄌㄧㄝˋㄅㄧㄠˇ =====
+File: examples/04_array.zyc
+------------------------------------------------------------
+[Input Code]
+ㄓㄨˋ ===== Example 4 (new feature 1): array / list ㄌㄧㄝˋㄅㄧㄠˇ =====
+
+ㄌㄧㄝˋㄅㄧㄠˇ scores ㄕㄜˋㄨㄟˊ [88, 92, 75, 60, 99]
+ㄧㄣˋㄔㄨ "scores:", scores
+ㄧㄣˋㄔㄨ "first:", scores[0], "last:", scores[ㄈㄨˋ 1]
+ㄐㄧㄚㄖㄨˋ(scores, 100)
+scores[3] ㄕㄜˋㄨㄟˊ 65
+ㄧㄣˋㄔㄨ "updated:", scores
+ㄧㄣˋㄔㄨ "sorted:", ㄆㄞˊㄒㄩˋ(scores)
+ㄧㄣˋㄔㄨ "max / min / sum:", ㄗㄨㄟˋㄉㄚˋ(scores), ㄗㄨㄟˋㄒㄧㄠˇ(scores), ㄗㄨㄥˇㄏㄜˊ(scores)
+ㄧㄣˋㄔㄨ "average:", ㄗㄨㄥˇㄏㄜˊ(scores) ㄔㄨˊ ㄔㄤˊㄉㄨˋ(scores)
+
+ㄓㄨˋ count scores of 90 or more
+ㄓㄥˇㄕㄨˋ high ㄕㄜˋㄨㄟˊ 0
+ㄘㄨㄥˊ i ㄕㄜˋㄨㄟˊ 0 ㄉㄠˋ ㄔㄤˊㄉㄨˋ(scores) ㄐㄧㄢˇ 1
+    ㄖㄨˊㄍㄨㄛˇ scores[i] ㄉㄚˋㄩˊㄉㄥˇㄩˊ 90 ㄐㄧㄡˋ
+        high ㄕㄜˋㄨㄟˊ high ㄐㄧㄚ 1
+    ㄐㄧㄝˊㄕㄨˋ
+ㄐㄧㄝˊㄕㄨˋ
+ㄧㄣˋㄔㄨ "scores >= 90:", high
+
+ㄓㄨˋ build a list of squares
+ㄌㄧㄝˋㄅㄧㄠˇ squares
+ㄘㄨㄥˊ n ㄕㄜˋㄨㄟˊ 1 ㄉㄠˋ 5
+    ㄐㄧㄚㄖㄨˋ(squares, n ㄔㄥˊ n)
+ㄐㄧㄝˊㄕㄨˋ
+ㄧㄣˋㄔㄨ "squares:", squares
+
+[Output]
+>> scores: [88, 92, 75, 60, 99]
+>> first: 88 last: 99
+>> updated: [88, 92, 75, 65, 99, 100]
+>> sorted: [65, 75, 88, 92, 99, 100]
+>> max / min / sum: 100 65 519
+>> average: 86.5
+>> scores >= 90: 3
+>> squares: [1, 4, 9, 16, 25]
+
+
+------------------------------------------------------------
+===== Example 5 (new feature 2): dictionary ㄗˋㄉㄧㄢˇ =====
+File: examples/05_dictionary.zyc
+------------------------------------------------------------
+[Input Code]
+ㄓㄨˋ ===== Example 5 (new feature 2): dictionary ㄗˋㄉㄧㄢˇ =====
+
+ㄗˋㄉㄧㄢˇ stock ㄕㄜˋㄨㄟˊ {"apple": 12, "banana": 5}
+ㄧㄣˋㄔㄨ "stock:", stock
+
+stock["mango"] ㄕㄜˋㄨㄟˊ 8                              ㄓㄨˋ add a key
+stock["banana"] ㄕㄜˋㄨㄟˊ stock["banana"] ㄐㄧㄚ 20       ㄓㄨˋ update a value
+ㄧㄣˋㄔㄨ "bananas:", stock["banana"]
+ㄧㄣˋㄔㄨ "items:", ㄔㄤˊㄉㄨˋ(stock)
+ㄧㄣˋㄔㄨ "has mango?", stock ㄅㄠㄏㄢˊ "mango"
+ㄧㄣˋㄔㄨ "has durian?", stock ㄅㄠㄏㄢˊ "durian"
+
+ㄕㄢㄔㄨˊ(stock, "apple")                                ㄓㄨˋ delete a key
+ㄧㄣˋㄔㄨ "keys:", ㄐㄧㄢˋ(stock)
+ㄧㄣˋㄔㄨ "values:", ㄓˊ(stock)
+
+ㄓㄨˋ go through every key
+ㄌㄧㄝˋㄅㄧㄠˇ names ㄕㄜˋㄨㄟˊ ㄐㄧㄢˋ(stock)
+ㄘㄨㄥˊ i ㄕㄜˋㄨㄟˊ 0 ㄉㄠˋ ㄔㄤˊㄉㄨˋ(names) ㄐㄧㄢˇ 1
+    ㄧㄣˋㄔㄨ names[i], "->", stock[names[i]]
+ㄐㄧㄝˊㄕㄨˋ
+
+ㄓㄨˋ a dict can span several lines, and a value can be a list
+ㄗˋㄉㄧㄢˇ fruit ㄕㄜˋㄨㄟˊ {
+    "name": "banana",
+    "colors": ["green", "yellow"]
+}
+ㄧㄣˋㄔㄨ fruit["name"], "turns", fruit["colors"][1]
+
+[Output]
+>> stock: {"apple": 12, "banana": 5}
+>> bananas: 25
+>> items: 3
+>> has mango? true
+>> has durian? false
+>> keys: ["banana", "mango"]
+>> values: [25, 8]
+>> banana -> 25
+>> mango -> 8
+>> banana turns yellow
+
+
+------------------------------------------------------------
+===== Example 6 (new feature 3): set ㄐㄧˊㄏㄜˊ =====
+File: examples/06_set.zyc
+------------------------------------------------------------
+[Input Code]
+ㄓㄨˋ ===== Example 6 (new feature 3): set ㄐㄧˊㄏㄜˊ =====
+
+ㄓㄨˋ a list with duplicates becomes a set
+ㄐㄧˊㄏㄜˊ visitors ㄕㄜˋㄨㄟˊ ["Amy", "Ben", "Amy", "Cara", "Ben", "Amy"]
+ㄧㄣˋㄔㄨ "unique visitors:", visitors
+ㄧㄣˋㄔㄨ "how many:", ㄔㄤˊㄉㄨˋ(visitors)
+
+ㄓㄨˋ add, delete, contains
+ㄐㄧㄚㄖㄨˋ(visitors, "Dan")
+ㄐㄧㄚㄖㄨˋ(visitors, "Amy")              ㄓㄨˋ already there, nothing changes
+ㄕㄢㄔㄨˊ(visitors, "Ben")
+ㄧㄣˋㄔㄨ "now:", visitors
+ㄧㄣˋㄔㄨ "Ben came?", visitors ㄅㄠㄏㄢˊ "Ben"
+
+ㄓㄨˋ an empty set, filled in a loop
+ㄐㄧˊㄏㄜˊ remainders
+ㄘㄨㄥˊ n ㄕㄜˋㄨㄟˊ 1 ㄉㄠˋ 10
+    ㄐㄧㄚㄖㄨˋ(remainders, n ㄩˊㄕㄨˋ 3)
+ㄐㄧㄝˊㄕㄨˋ
+ㄧㄣˋㄔㄨ "n mod 3 gives:", remainders
+
+ㄓㄨˋ set operations: ㄐㄧㄚ union, ㄔㄥˊ intersection, ㄐㄧㄢˇ difference
+ㄐㄧˊㄏㄜˊ math_club ㄕㄜˋㄨㄟˊ {"Amy", "Ben", "Cara"}
+ㄐㄧˊㄏㄜˊ art_club ㄕㄜˋㄨㄟˊ {"Cara", "Dan"}
+ㄧㄣˋㄔㄨ "in any club:", math_club ㄐㄧㄚ art_club
+ㄧㄣˋㄔㄨ "in both clubs:", math_club ㄔㄥˊ art_club
+ㄧㄣˋㄔㄨ "math only:", math_club ㄐㄧㄢˇ art_club
+ㄧㄣˋㄔㄨ "sorted list:", ㄆㄞˊㄒㄩˋ(math_club ㄐㄧㄚ art_club)
+
+[Output]
+>> unique visitors: {"Amy", "Ben", "Cara"}
+>> how many: 3
+>> now: {"Amy", "Cara", "Dan"}
+>> Ben came? false
+>> n mod 3 gives: {0, 1, 2}
+>> in any club: {"Amy", "Ben", "Cara", "Dan"}
+>> in both clubs: {"Cara"}
+>> math only: {"Amy", "Ben"}
+>> sorted list: ["Amy", "Ben", "Cara", "Dan"]
+
+
+------------------------------------------------------------
+===== Example 7: showcase - class report card =====
+File: examples/07_showcase.zyc
+------------------------------------------------------------
+[Input Code]
+ㄓㄨˋ ===== Example 7: showcase - class report card =====
+ㄓㄨˋ uses variables, arithmetic, if/else, while, for, print, comments, array, dictionary and set
+
+ㄗˋㄉㄧㄢˇ grades ㄕㄜˋㄨㄟˊ {
+    "Alice": [90, 85, 77],
+    "Bob": [80, 70, 75],
+    "Cindy": [100, 95, 99],
+    "David": [40, 52, 37]
+}
+ㄌㄧㄝˋㄅㄧㄠˇ names ㄕㄜˋㄨㄟˊ ㄐㄧㄢˋ(grades)
+ㄐㄧˊㄏㄜˊ letters
+ㄌㄧㄝˋㄅㄧㄠˇ retake
+ㄒㄧㄠˇㄕㄨˋ best_avg ㄕㄜˋㄨㄟˊ 0
+ㄗˋㄔㄨㄢˋ top_student ㄕㄜˋㄨㄟˊ ""
+
+ㄧㄣˋㄔㄨ "------ Report Card ------"
+ㄘㄨㄥˊ i ㄕㄜˋㄨㄟˊ 0 ㄉㄠˋ ㄔㄤˊㄉㄨˋ(names) ㄐㄧㄢˇ 1
+    ㄗˋㄔㄨㄢˋ name ㄕㄜˋㄨㄟˊ names[i]
+    ㄒㄧㄠˇㄕㄨˋ avg ㄕㄜˋㄨㄟˊ ㄗㄨㄥˇㄏㄜˊ(grades[name]) ㄔㄨˊ ㄔㄤˊㄉㄨˋ(grades[name])
+    ㄗˋㄔㄨㄢˋ grade ㄕㄜˋㄨㄟˊ "F"
+    ㄖㄨˊㄍㄨㄛˇ avg ㄉㄚˋㄩˊㄉㄥˇㄩˊ 90 ㄐㄧㄡˋ
+        grade ㄕㄜˋㄨㄟˊ "A"
+    ㄈㄡˇㄗㄜˊ
+        ㄖㄨˊㄍㄨㄛˇ avg ㄉㄚˋㄩˊㄉㄥˇㄩˊ 60 ㄐㄧㄡˋ
+            grade ㄕㄜˋㄨㄟˊ "B"
+        ㄐㄧㄝˊㄕㄨˋ
+    ㄐㄧㄝˊㄕㄨˋ
+    ㄐㄧㄚㄖㄨˋ(letters, grade)
+    ㄧㄣˋㄔㄨ name, "average", avg, "grade", grade
+    ㄖㄨˊㄍㄨㄛˇ grade ㄉㄥˇㄩˊ "F" ㄐㄧㄡˋ
+        ㄐㄧㄚㄖㄨˋ(retake, name)
+    ㄐㄧㄝˊㄕㄨˋ
+    ㄖㄨˊㄍㄨㄛˇ avg ㄉㄚˋㄩˊ best_avg ㄐㄧㄡˋ
+        best_avg ㄕㄜˋㄨㄟˊ avg
+        top_student ㄕㄜˋㄨㄟˊ name
+    ㄐㄧㄝˊㄕㄨˋ
+ㄐㄧㄝˊㄕㄨˋ
+ㄧㄣˋㄔㄨ "-------------------------"
+ㄧㄣˋㄔㄨ "grades given:", letters
+ㄧㄣˋㄔㄨ "top student:", top_student, best_avg
+ㄧㄣˋㄔㄨ "retake:", retake
+
+ㄓㄨˋ while loop: count down the days until the retake exam
+ㄓㄥˇㄕㄨˋ days ㄕㄜˋㄨㄟˊ 3
+ㄉㄤ days ㄉㄚˋㄩˊ 0 ㄕˊ
+    ㄧㄣˋㄔㄨ days, "day(s) until the retake"
+    days ㄕㄜˋㄨㄟˊ days ㄐㄧㄢˇ 1
+ㄐㄧㄝˊㄕㄨˋ
+ㄧㄣˋㄔㄨ "Good luck!"
+
+[Output]
+>> ------ Report Card ------
+>> Alice average 84 grade B
+>> Bob average 75 grade B
+>> Cindy average 98 grade A
+>> David average 43 grade F
+>> -------------------------
+>> grades given: {"A", "B", "F"}
+>> top student: Cindy 98
+>> retake: ["David"]
+>> 3 day(s) until the retake
+>> 2 day(s) until the retake
+>> 1 day(s) until the retake
+>> Good luck!
+
+
+PART 3: ERROR CASES (the compiler catches mistakes)
+============================================================
+
+------------------------------------------------------------
+Error example 1 (stage 1, lexer): string is never closed
+File: examples/errors/e1_lex_error.zyc
+------------------------------------------------------------
+[Input Code]
+ㄓㄨˋ Error example 1 (stage 1, lexer): string is never closed
+ㄗˋㄔㄨㄢˋ greeting ㄕㄜˋㄨㄟˊ "hello
+ㄧㄣˋㄔㄨ greeting
+
+[Output]
+>> ✘ Lexical Error (line 2): string is missing its closing "
+>>     2 | ㄗˋㄔㄨㄢˋ greeting ㄕㄜˋㄨㄟˊ "hello
+
+
+------------------------------------------------------------
+Error example 2 (stage 2, parser): ㄖㄨˊㄍㄨㄛˇ (if) without ㄐㄧㄝˊㄕㄨˋ (end)
+File: examples/errors/e2_syntax_error.zyc
+------------------------------------------------------------
+[Input Code]
+ㄓㄨˋ Error example 2 (stage 2, parser): ㄖㄨˊㄍㄨㄛˇ (if) without ㄐㄧㄝˊㄕㄨˋ (end)
+ㄓㄥˇㄕㄨˋ x ㄕㄜˋㄨㄟˊ 5
+ㄖㄨˊㄍㄨㄛˇ x ㄉㄚˋㄩˊ 3 ㄐㄧㄡˋ
+    ㄧㄣˋㄔㄨ "x is big"
+
+[Output]
+>> ✘ Syntax Error (line 3): ㄖㄨˊㄍㄨㄛˇ (if) on line 3 is missing its ㄐㄧㄝˊㄕㄨˋ (end)
+>>     3 | ㄖㄨˊㄍㄨㄛˇ x ㄉㄚˋㄩˊ 3 ㄐㄧㄡˋ
+
+
+------------------------------------------------------------
+Error example 3 (stage 2, parser): wrong tone, the compiler suggests the right word
+File: examples/errors/e3_wrong_tone.zyc
+------------------------------------------------------------
+[Input Code]
+ㄓㄨˋ Error example 3 (stage 2, parser): wrong tone, the compiler suggests the right word
+ㄧㄣˋㄔㄨˋ "hello"
+
+[Output]
+>> ✘ Syntax Error (line 2): unknown word "ㄧㄣˋㄔㄨˋ". Did you mean ㄧㄣˋㄔㄨ (print)? Check the tone!
+>>     2 | ㄧㄣˋㄔㄨˋ "hello"
+
+
+------------------------------------------------------------
+Error example 4 (stage 3, runtime): variable used before it is declared
+File: examples/errors/e4_undeclared.zyc
+------------------------------------------------------------
+[Input Code]
+ㄓㄨˋ Error example 4 (stage 3, runtime): variable used before it is declared
+ㄓㄥˇㄕㄨˋ a ㄕㄜˋㄨㄟˊ 1
+ㄧㄣˋㄔㄨ a ㄐㄧㄚ b
+
+[Output]
+>> ✘ Runtime Error (line 3): variable "b" is not declared (declare it first, e.g. ㄓㄥˇㄕㄨˋ x ㄕㄜˋㄨㄟˊ 0)
+>>     3 | ㄧㄣˋㄔㄨ a ㄐㄧㄚ b
+
+
+------------------------------------------------------------
+Error example 5 (stage 3, runtime): division by zero - earlier lines still run
+File: examples/errors/e5_divide_by_zero.zyc
+------------------------------------------------------------
+[Input Code]
+ㄓㄨˋ Error example 5 (stage 3, runtime): division by zero - earlier lines still run
+ㄗˋㄉㄧㄢˇ prices ㄕㄜˋㄨㄟˊ {"apple": 30}
+ㄧㄣˋㄔㄨ "apple", prices["apple"]
+ㄓㄥˇㄕㄨˋ qty ㄕㄜˋㄨㄟˊ 0
+ㄧㄣˋㄔㄨ "average price:", prices["apple"] ㄔㄨˊ qty
+
+[Output]
+>> apple 30
+>> ✘ Runtime Error (line 5): division by zero
+>>     5 | ㄧㄣˋㄔㄨ "average price:", prices["apple"] ㄔㄨˊ qty
+
+
+------------------------------------------------------------
+Error example 6 (stage 3, runtime): key not in the dictionary
+File: examples/errors/e6_missing_key.zyc
+------------------------------------------------------------
+[Input Code]
+ㄓㄨˋ Error example 6 (stage 3, runtime): key not in the dictionary
+ㄗˋㄉㄧㄢˇ phone_book ㄕㄜˋㄨㄟˊ {"Alice": "0912"}
+ㄧㄣˋㄔㄨ phone_book["Bob"]
+
+[Output]
+>> ✘ Runtime Error (line 3): key "Bob" not found in dict
+>>     3 | ㄧㄣˋㄔㄨ phone_book["Bob"]
+
+

@@ -1,0 +1,9 @@
+unique visitors: {"Amy", "Ben", "Cara"}
+how many: 3
+now: {"Amy", "Cara", "Dan"}
+Ben came? false
+n mod 3 gives: {0, 1, 2}
+in any club: {"Amy", "Ben", "Cara", "Dan"}
+in both clubs: {"Cara"}
+math only: {"Amy", "Ben"}
+sorted list: ["Amy", "Ben", "Cara", "Dan"]

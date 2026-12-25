@@ -1,0 +1,7 @@
+ㄓㄨˋ Example 5: For Loop - odd numbers from 1 to 5
+ㄧㄣˋㄔㄨ "Filtering Odd Numbers (1~5):"
+ㄘㄨㄥˊ i ㄕㄜˋㄨㄟˊ 1 ㄉㄠˋ 5
+    ㄖㄨˊㄍㄨㄛˇ i ㄩˊㄕㄨˋ 2 ㄉㄥˇㄩˊ 1 ㄐㄧㄡˋ
+        ㄧㄣˋㄔㄨ "Odd Number Found:", i
+    ㄐㄧㄝˊㄕㄨˋ
+ㄐㄧㄝˊㄕㄨˋ

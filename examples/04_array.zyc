@@ -1,0 +1,27 @@
+ㄓㄨˋ ===== Example 4 (new feature 1): array / list ㄌㄧㄝˋㄅㄧㄠˇ =====
+
+ㄌㄧㄝˋㄅㄧㄠˇ scores ㄕㄜˋㄨㄟˊ [88, 92, 75, 60, 99]
+ㄧㄣˋㄔㄨ "scores:", scores
+ㄧㄣˋㄔㄨ "first:", scores[0], "last:", scores[ㄈㄨˋ 1]
+ㄐㄧㄚㄖㄨˋ(scores, 100)
+scores[3] ㄕㄜˋㄨㄟˊ 65
+ㄧㄣˋㄔㄨ "updated:", scores
+ㄧㄣˋㄔㄨ "sorted:", ㄆㄞˊㄒㄩˋ(scores)
+ㄧㄣˋㄔㄨ "max / min / sum:", ㄗㄨㄟˋㄉㄚˋ(scores), ㄗㄨㄟˋㄒㄧㄠˇ(scores), ㄗㄨㄥˇㄏㄜˊ(scores)
+ㄧㄣˋㄔㄨ "average:", ㄗㄨㄥˇㄏㄜˊ(scores) ㄔㄨˊ ㄔㄤˊㄉㄨˋ(scores)
+
+ㄓㄨˋ count scores of 90 or more
+ㄓㄥˇㄕㄨˋ high ㄕㄜˋㄨㄟˊ 0
+ㄘㄨㄥˊ i ㄕㄜˋㄨㄟˊ 0 ㄉㄠˋ ㄔㄤˊㄉㄨˋ(scores) ㄐㄧㄢˇ 1
+    ㄖㄨˊㄍㄨㄛˇ scores[i] ㄉㄚˋㄩˊㄉㄥˇㄩˊ 90 ㄐㄧㄡˋ
+        high ㄕㄜˋㄨㄟˊ high ㄐㄧㄚ 1
+    ㄐㄧㄝˊㄕㄨˋ
+ㄐㄧㄝˊㄕㄨˋ
+ㄧㄣˋㄔㄨ "scores >= 90:", high
+
+ㄓㄨˋ build a list of squares
+ㄌㄧㄝˋㄅㄧㄠˇ squares
+ㄘㄨㄥˊ n ㄕㄜˋㄨㄟˊ 1 ㄉㄠˋ 5
+    ㄐㄧㄚㄖㄨˋ(squares, n ㄔㄥˊ n)
+ㄐㄧㄝˊㄕㄨˋ
+ㄧㄣˋㄔㄨ "squares:", squares

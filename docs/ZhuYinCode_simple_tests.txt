@@ -1,0 +1,223 @@
+﻿ZhuYinCode - One Test per Feature (compared with C++)
+
+Copy the lines under [ZhuYinCode], run paste_demo.bat, paste, type RUN.
+The result should match [Output].
+
+========================================================
+Test 1: Declare Variables
+========================================================
+[C++]
+    int num = 10;
+    float pi = 3.14;
+    string name = "Amy";
+    bool ok = true;
+    cout << num << pi << name << ok;
+
+[ZhuYinCode]
+ㄓㄥˇㄕㄨˋ num ㄕㄜˋㄨㄟˊ 10
+ㄒㄧㄠˇㄕㄨˋ pi ㄕㄜˋㄨㄟˊ 3.14
+ㄗˋㄔㄨㄢˋ name ㄕㄜˋㄨㄟˊ "Amy"
+ㄅㄨˋㄌㄧㄣˊ ok ㄕㄜˋㄨㄟˊ ㄓㄣ
+ㄧㄣˋㄔㄨ num, pi, name, ok
+
+[Output]
+>> 10 3.14 Amy true
+
+
+========================================================
+Test 2: Print
+========================================================
+[C++]
+    int age = 18;
+    cout << "Hello World!" << endl;
+    cout << "age: " << age;
+
+[ZhuYinCode]
+ㄓㄥˇㄕㄨˋ age ㄕㄜˋㄨㄟˊ 18
+ㄧㄣˋㄔㄨ "Hello World!"
+ㄧㄣˋㄔㄨ "age:", age
+
+[Output]
+>> Hello World!
+>> age: 18
+
+
+========================================================
+Test 3: Basic Arithmetic
+========================================================
+[C++]
+    int x = 10, y = 4;
+    cout << x + y << x - y << x * y << (double)x / y << x % 3;
+
+[ZhuYinCode]
+ㄓㄥˇㄕㄨˋ x ㄕㄜˋㄨㄟˊ 10
+ㄓㄥˇㄕㄨˋ y ㄕㄜˋㄨㄟˊ 4
+ㄧㄣˋㄔㄨ x ㄐㄧㄚ y, x ㄐㄧㄢˇ y, x ㄔㄥˊ y, x ㄔㄨˊ y, x ㄩˊㄕㄨˋ 3
+
+[Output]
+>> 14 6 40 2.5 1
+
+
+========================================================
+Test 4: Condition (if / else)
+========================================================
+[C++]
+    int score = 85;
+    if (score >= 60) {
+        cout << "pass";
+    } else {
+        cout << "fail";
+    }
+
+[ZhuYinCode]
+ㄓㄥˇㄕㄨˋ score ㄕㄜˋㄨㄟˊ 85
+ㄖㄨˊㄍㄨㄛˇ score ㄉㄚˋㄩˊㄉㄥˇㄩˊ 60 ㄐㄧㄡˋ
+    ㄧㄣˋㄔㄨ "pass"
+ㄈㄡˇㄗㄜˊ
+    ㄧㄣˋㄔㄨ "fail"
+ㄐㄧㄝˊㄕㄨˋ
+
+[Output]
+>> pass
+
+
+========================================================
+Test 5: Loop (for / while)
+========================================================
+[C++]
+    for (int i = 1; i <= 3; i++) {
+        cout << "for " << i;
+    }
+    int j = 3;
+    while (j > 0) {
+        cout << "while " << j;
+        j = j - 1;
+    }
+
+[ZhuYinCode]
+ㄘㄨㄥˊ i ㄕㄜˋㄨㄟˊ 1 ㄉㄠˋ 3
+    ㄧㄣˋㄔㄨ "for", i
+ㄐㄧㄝˊㄕㄨˋ
+ㄓㄥˇㄕㄨˋ j ㄕㄜˋㄨㄟˊ 3
+ㄉㄤ j ㄉㄚˋㄩˊ 0 ㄕˊ
+    ㄧㄣˋㄔㄨ "while", j
+    j ㄕㄜˋㄨㄟˊ j ㄐㄧㄢˇ 1
+ㄐㄧㄝˊㄕㄨˋ
+
+[Output]
+>> for 1
+>> for 2
+>> for 3
+>> while 3
+>> while 2
+>> while 1
+
+
+========================================================
+Test 6: Comments
+========================================================
+[C++]
+    // line comment
+    /* block comment
+    cout << "hidden"; */
+    cout << "shown";
+
+[ZhuYinCode]
+ㄓㄨˋ line comment
+ㄓㄨˋㄎㄞ block comment
+ㄧㄣˋㄔㄨ "hidden" ㄓㄨˋㄍㄨㄢ
+ㄧㄣˋㄔㄨ "shown"
+
+[Output]
+>> shown
+
+
+========================================================
+Test 7: Array
+========================================================
+[C++]
+    vector<int> a = {3, 1, 2};
+    a.push_back(4);
+    cout << a[0] << a.size();
+    sort(a.begin(), a.end());
+
+[ZhuYinCode]
+ㄌㄧㄝˋㄅㄧㄠˇ a ㄕㄜˋㄨㄟˊ [3, 1, 2]
+ㄐㄧㄚㄖㄨˋ(a, 4)
+ㄧㄣˋㄔㄨ a, a[0], ㄔㄤˊㄉㄨˋ(a)
+ㄧㄣˋㄔㄨ ㄆㄞˊㄒㄩˋ(a)
+
+[Output]
+>> [3, 1, 2, 4] 3 4
+>> [1, 2, 3, 4]
+
+
+========================================================
+Test 8: Dictionary
+========================================================
+[C++]
+    map<string, int> d = {{"tea", 30}};
+    d["milk"] = 40;
+    cout << d["tea"] << d.count("milk");
+
+[ZhuYinCode]
+ㄗˋㄉㄧㄢˇ d ㄕㄜˋㄨㄟˊ {"tea": 30}
+d["milk"] ㄕㄜˋㄨㄟˊ 40
+ㄧㄣˋㄔㄨ d
+ㄧㄣˋㄔㄨ d["tea"], d ㄅㄠㄏㄢˊ "milk"
+
+[Output]
+>> {"tea": 30, "milk": 40}
+>> 30 true
+
+
+========================================================
+Test 9: Set
+========================================================
+[C++]
+    set<int> s = {1, 1, 2, 3, 3};
+    s.insert(5);
+    cout << s.count(2);
+    // plus union (s + {9}) and intersection (s * {2, 3})
+
+[ZhuYinCode]
+ㄐㄧˊㄏㄜˊ s ㄕㄜˋㄨㄟˊ [1, 1, 2, 3, 3]
+ㄐㄧㄚㄖㄨˋ(s, 5)
+ㄧㄣˋㄔㄨ s, s ㄅㄠㄏㄢˊ 2
+ㄧㄣˋㄔㄨ s ㄐㄧㄚ {9}, s ㄔㄥˊ {2, 3}
+
+[Output]
+>> {1, 2, 3, 5} true
+>> {1, 2, 3, 5, 9} {2, 3}
+
+
+========================================================
+Test 10: Tone changes the meaning (new syntax)
+========================================================
+[C++]
+    cout << 1 + 1;
+    cout << false;
+
+[ZhuYinCode]
+ㄧㄣˋㄔㄨ 1 ㄐㄧㄚ 1
+ㄧㄣˋㄔㄨ ㄐㄧㄚˇ
+
+[Output]
+>> 2
+>> false
+
+
+========================================================
+Test 11: Wrong tone is caught (new feature)
+========================================================
+[C++]
+    (no C++ version)
+
+[ZhuYinCode]
+ㄧㄣˋㄔㄨˋ "hi"
+
+[Output]
+>> ✘ Syntax Error (line 1): unknown word "ㄧㄣˋㄔㄨˋ". Did you mean ㄧㄣˋㄔㄨ (print)? Check the tone!
+>>     1 | ㄧㄣˋㄔㄨˋ "hi"
+
+

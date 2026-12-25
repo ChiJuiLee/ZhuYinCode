@@ -1,0 +1,28 @@
+ㄓㄨˋ ===== Example 6 (new feature 3): set ㄐㄧˊㄏㄜˊ =====
+
+ㄓㄨˋ a list with duplicates becomes a set
+ㄐㄧˊㄏㄜˊ visitors ㄕㄜˋㄨㄟˊ ["Amy", "Ben", "Amy", "Cara", "Ben", "Amy"]
+ㄧㄣˋㄔㄨ "unique visitors:", visitors
+ㄧㄣˋㄔㄨ "how many:", ㄔㄤˊㄉㄨˋ(visitors)
+
+ㄓㄨˋ add, delete, contains
+ㄐㄧㄚㄖㄨˋ(visitors, "Dan")
+ㄐㄧㄚㄖㄨˋ(visitors, "Amy")              ㄓㄨˋ already there, nothing changes
+ㄕㄢㄔㄨˊ(visitors, "Ben")
+ㄧㄣˋㄔㄨ "now:", visitors
+ㄧㄣˋㄔㄨ "Ben came?", visitors ㄅㄠㄏㄢˊ "Ben"
+
+ㄓㄨˋ an empty set, filled in a loop
+ㄐㄧˊㄏㄜˊ remainders
+ㄘㄨㄥˊ n ㄕㄜˋㄨㄟˊ 1 ㄉㄠˋ 10
+    ㄐㄧㄚㄖㄨˋ(remainders, n ㄩˊㄕㄨˋ 3)
+ㄐㄧㄝˊㄕㄨˋ
+ㄧㄣˋㄔㄨ "n mod 3 gives:", remainders
+
+ㄓㄨˋ set operations: ㄐㄧㄚ union, ㄔㄥˊ intersection, ㄐㄧㄢˇ difference
+ㄐㄧˊㄏㄜˊ math_club ㄕㄜˋㄨㄟˊ {"Amy", "Ben", "Cara"}
+ㄐㄧˊㄏㄜˊ art_club ㄕㄜˋㄨㄟˊ {"Cara", "Dan"}
+ㄧㄣˋㄔㄨ "in any club:", math_club ㄐㄧㄚ art_club
+ㄧㄣˋㄔㄨ "in both clubs:", math_club ㄔㄥˊ art_club
+ㄧㄣˋㄔㄨ "math only:", math_club ㄐㄧㄢˇ art_club
+ㄧㄣˋㄔㄨ "sorted list:", ㄆㄞˊㄒㄩˋ(math_club ㄐㄧㄚ art_club)

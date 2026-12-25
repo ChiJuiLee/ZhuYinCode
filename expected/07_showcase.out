@@ -1,0 +1,13 @@
+------ Report Card ------
+Alice average 84 grade B
+Bob average 75 grade B
+Cindy average 98 grade A
+David average 43 grade F
+-------------------------
+grades given: {"A", "B", "F"}
+top student: Cindy 98
+retake: ["David"]
+3 day(s) until the retake
+2 day(s) until the retake
+1 day(s) until the retake
+Good luck!

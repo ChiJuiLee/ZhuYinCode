@@ -1,0 +1,12 @@
+ㄓㄨˋ Example 9 (new feature): Set - no duplicates
+ㄐㄧˊㄏㄜˊ tags ㄕㄜˋㄨㄟˊ ["red", "blue", "red", "green", "blue"]
+ㄧㄣˋㄔㄨ tags, "size:", ㄔㄤˊㄉㄨˋ(tags)
+ㄐㄧㄚㄖㄨˋ(tags, "red")
+ㄐㄧㄚㄖㄨˋ(tags, "pink")
+ㄧㄣˋㄔㄨ tags
+ㄧㄣˋㄔㄨ "has blue?", tags ㄅㄠㄏㄢˊ "blue"
+ㄐㄧˊㄏㄜˊ a ㄕㄜˋㄨㄟˊ {1, 2, 3}
+ㄐㄧˊㄏㄜˊ b ㄕㄜˋㄨㄟˊ {2, 3, 4}
+ㄧㄣˋㄔㄨ "union:", a ㄐㄧㄚ b
+ㄧㄣˋㄔㄨ "intersection:", a ㄔㄥˊ b
+ㄧㄣˋㄔㄨ "difference:", a ㄐㄧㄢˇ b

@@ -1,0 +1,28 @@
+ㄓㄨˋ ===== Example 5 (new feature 2): dictionary ㄗˋㄉㄧㄢˇ =====
+
+ㄗˋㄉㄧㄢˇ stock ㄕㄜˋㄨㄟˊ {"apple": 12, "banana": 5}
+ㄧㄣˋㄔㄨ "stock:", stock
+
+stock["mango"] ㄕㄜˋㄨㄟˊ 8                              ㄓㄨˋ add a key
+stock["banana"] ㄕㄜˋㄨㄟˊ stock["banana"] ㄐㄧㄚ 20       ㄓㄨˋ update a value
+ㄧㄣˋㄔㄨ "bananas:", stock["banana"]
+ㄧㄣˋㄔㄨ "items:", ㄔㄤˊㄉㄨˋ(stock)
+ㄧㄣˋㄔㄨ "has mango?", stock ㄅㄠㄏㄢˊ "mango"
+ㄧㄣˋㄔㄨ "has durian?", stock ㄅㄠㄏㄢˊ "durian"
+
+ㄕㄢㄔㄨˊ(stock, "apple")                                ㄓㄨˋ delete a key
+ㄧㄣˋㄔㄨ "keys:", ㄐㄧㄢˋ(stock)
+ㄧㄣˋㄔㄨ "values:", ㄓˊ(stock)
+
+ㄓㄨˋ go through every key
+ㄌㄧㄝˋㄅㄧㄠˇ names ㄕㄜˋㄨㄟˊ ㄐㄧㄢˋ(stock)
+ㄘㄨㄥˊ i ㄕㄜˋㄨㄟˊ 0 ㄉㄠˋ ㄔㄤˊㄉㄨˋ(names) ㄐㄧㄢˇ 1
+    ㄧㄣˋㄔㄨ names[i], "->", stock[names[i]]
+ㄐㄧㄝˊㄕㄨˋ
+
+ㄓㄨˋ a dict can span several lines, and a value can be a list
+ㄗˋㄉㄧㄢˇ fruit ㄕㄜˋㄨㄟˊ {
+    "name": "banana",
+    "colors": ["green", "yellow"]
+}
+ㄧㄣˋㄔㄨ fruit["name"], "turns", fruit["colors"][1]

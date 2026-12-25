@@ -1,0 +1,29 @@
+ㄓㄨˋ ===== Example 1: variables, arithmetic, comments, print =====
+ㄓㄨˋㄎㄞ
+    Block comment: nothing in here runs.
+    ㄧㄣˋㄔㄨ "you cannot see me"
+ㄓㄨˋㄍㄨㄢ
+
+ㄓㄥˇㄕㄨˋ apples ㄕㄜˋㄨㄟˊ 12
+ㄓㄥˇㄕㄨˋ bananas ㄕㄜˋㄨㄟˊ 5
+ㄒㄧㄠˇㄕㄨˋ unit_price ㄕㄜˋㄨㄟˊ 2.5
+ㄗˋㄔㄨㄢˋ shop_name ㄕㄜˋㄨㄟˊ 「ZhuYinCode Fruit Shop」
+ㄅㄨˋㄌㄧㄣˊ is_open ㄕㄜˋㄨㄟˊ ㄓㄣ
+ㄅㄧㄢˋㄕㄨˋ note            ㄓㄨˋ no initial value -> null
+
+ㄧㄣˋㄔㄨ shop_name, is_open, note
+ㄧㄣˋㄔㄨ "plus:", apples ㄐㄧㄚ bananas
+ㄧㄣˋㄔㄨ "minus:", apples ㄐㄧㄢˇ bananas
+ㄧㄣˋㄔㄨ "times:", apples ㄔㄥˊ bananas
+ㄧㄣˋㄔㄨ "divide:", apples ㄔㄨˊ bananas
+ㄧㄣˋㄔㄨ "exact divide:", apples ㄔㄨˊ 4
+ㄧㄣˋㄔㄨ "mod:", apples ㄩˊㄕㄨˋ bananas
+ㄧㄣˋㄔㄨ "precedence:", 2 ㄐㄧㄚ 3 ㄔㄥˊ 4, (2 ㄐㄧㄚ 3) ㄔㄥˊ 4
+ㄧㄣˋㄔㄨ "negative:", ㄈㄨˋ apples ㄐㄧㄚ 2
+ㄧㄣˋㄔㄨ "total price:", (apples ㄐㄧㄚ bananas) ㄔㄥˊ unit_price
+
+ㄓㄨˋ update variables
+apples ㄕㄜˋㄨㄟˊ apples ㄐㄧㄢˇ 2
+bananas ㄕㄜˋㄨㄟˊ bananas ㄐㄧㄚ 10
+ㄧㄣˋㄔㄨ "after update:", apples, bananas
+ㄧㄣˋㄔㄨ shop_name ㄐㄧㄚ " has " ㄐㄧㄚ apples ㄐㄧㄚ " apples"

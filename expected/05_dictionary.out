@@ -1,0 +1,10 @@
+stock: {"apple": 12, "banana": 5}
+bananas: 25
+items: 3
+has mango? true
+has durian? false
+keys: ["banana", "mango"]
+values: [25, 8]
+banana -> 25
+mango -> 8
+banana turns yellow

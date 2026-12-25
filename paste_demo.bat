@@ -1,0 +1,16 @@
+@echo off
+chcp 65001 >nul
+cd /d "%~dp0"
+set PY=
+python --version >nul 2>&1
+if not errorlevel 1 set PY=python
+if not defined PY (
+    py --version >nul 2>&1
+    if not errorlevel 1 set PY=py
+)
+if not defined PY (
+    echo Python is not installed on this computer. Open demo_report.html instead.
+) else (
+    %PY% paste_demo.py
+)
+pause

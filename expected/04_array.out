@@ -1,0 +1,8 @@
+scores: [88, 92, 75, 60, 99]
+first: 88 last: 99
+updated: [88, 92, 75, 65, 99, 100]
+sorted: [65, 75, 88, 92, 99, 100]
+max / min / sum: 100 65 519
+average: 86.5
+scores >= 90: 3
+squares: [1, 4, 9, 16, 25]

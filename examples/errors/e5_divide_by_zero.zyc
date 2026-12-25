@@ -1,0 +1,5 @@
+ㄓㄨˋ Error example 5 (stage 3, runtime): division by zero - earlier lines still run
+ㄗˋㄉㄧㄢˇ prices ㄕㄜˋㄨㄟˊ {"apple": 30}
+ㄧㄣˋㄔㄨ "apple", prices["apple"]
+ㄓㄥˇㄕㄨˋ qty ㄕㄜˋㄨㄟˊ 0
+ㄧㄣˋㄔㄨ "average price:", prices["apple"] ㄔㄨˊ qty

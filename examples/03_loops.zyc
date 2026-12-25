@@ -1,0 +1,37 @@
+ㄓㄨˋ ===== Example 3: loops =====
+
+ㄓㄨˋ while loop: ㄉㄤ (while) condition ㄕˊ (do) ... ㄐㄧㄝˊㄕㄨˋ (end)
+ㄓㄥˇㄕㄨˋ count ㄕㄜˋㄨㄟˊ 1
+ㄓㄥˇㄕㄨˋ total ㄕㄜˋㄨㄟˊ 0
+ㄉㄤ count ㄒㄧㄠˇㄩˊㄉㄥˇㄩˊ 10 ㄕˊ
+    total ㄕㄜˋㄨㄟˊ total ㄐㄧㄚ count
+    count ㄕㄜˋㄨㄟˊ count ㄐㄧㄚ 1
+ㄐㄧㄝˊㄕㄨˋ
+ㄧㄣˋㄔㄨ "1 + 2 + ... + 10 =", total
+
+ㄓㄨˋ for loop: ㄘㄨㄥˊ (for) i ㄕㄜˋㄨㄟˊ (assign) 1 ㄉㄠˋ (to) 3
+ㄘㄨㄥˊ i ㄕㄜˋㄨㄟˊ 1 ㄉㄠˋ 3
+    ㄧㄣˋㄔㄨ "round", i
+ㄐㄧㄝˊㄕㄨˋ
+
+ㄓㄨˋ nested loops: multiplication table (first 3 rows)
+ㄘㄨㄥˊ row ㄕㄜˋㄨㄟˊ 1 ㄉㄠˋ 3
+    ㄗˋㄔㄨㄢˋ line ㄕㄜˋㄨㄟˊ ""
+    ㄘㄨㄥˊ col ㄕㄜˋㄨㄟˊ 1 ㄉㄠˋ 3
+        line ㄕㄜˋㄨㄟˊ line ㄐㄧㄚ row ㄐㄧㄚ "x" ㄐㄧㄚ col ㄐㄧㄚ "=" ㄐㄧㄚ row ㄔㄥˊ col ㄐㄧㄚ "  "
+    ㄐㄧㄝˊㄕㄨˋ
+    ㄧㄣˋㄔㄨ line
+ㄐㄧㄝˊㄕㄨˋ
+
+ㄓㄨˋ Fibonacci (while loop)
+ㄓㄥˇㄕㄨˋ a ㄕㄜˋㄨㄟˊ 0
+ㄓㄥˇㄕㄨˋ b ㄕㄜˋㄨㄟˊ 1
+ㄓㄥˇㄕㄨˋ c ㄕㄜˋㄨㄟˊ 0
+ㄗˋㄔㄨㄢˋ sequence ㄕㄜˋㄨㄟˊ ""
+ㄘㄨㄥˊ k ㄕㄜˋㄨㄟˊ 1 ㄉㄠˋ 10
+    sequence ㄕㄜˋㄨㄟˊ sequence ㄐㄧㄚ a ㄐㄧㄚ " "
+    c ㄕㄜˋㄨㄟˊ a ㄐㄧㄚ b
+    a ㄕㄜˋㄨㄟˊ b
+    b ㄕㄜˋㄨㄟˊ c
+ㄐㄧㄝˊㄕㄨˋ
+ㄧㄣˋㄔㄨ "Fibonacci: " ㄐㄧㄚ sequence

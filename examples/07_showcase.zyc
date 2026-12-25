@@ -1,0 +1,49 @@
+ㄓㄨˋ ===== Example 7: showcase - class report card =====
+ㄓㄨˋ uses variables, arithmetic, if/else, while, for, print, comments, array, dictionary and set
+
+ㄗˋㄉㄧㄢˇ grades ㄕㄜˋㄨㄟˊ {
+    "Alice": [90, 85, 77],
+    "Bob": [80, 70, 75],
+    "Cindy": [100, 95, 99],
+    "David": [40, 52, 37]
+}
+ㄌㄧㄝˋㄅㄧㄠˇ names ㄕㄜˋㄨㄟˊ ㄐㄧㄢˋ(grades)
+ㄐㄧˊㄏㄜˊ letters
+ㄌㄧㄝˋㄅㄧㄠˇ retake
+ㄒㄧㄠˇㄕㄨˋ best_avg ㄕㄜˋㄨㄟˊ 0
+ㄗˋㄔㄨㄢˋ top_student ㄕㄜˋㄨㄟˊ ""
+
+ㄧㄣˋㄔㄨ "------ Report Card ------"
+ㄘㄨㄥˊ i ㄕㄜˋㄨㄟˊ 0 ㄉㄠˋ ㄔㄤˊㄉㄨˋ(names) ㄐㄧㄢˇ 1
+    ㄗˋㄔㄨㄢˋ name ㄕㄜˋㄨㄟˊ names[i]
+    ㄒㄧㄠˇㄕㄨˋ avg ㄕㄜˋㄨㄟˊ ㄗㄨㄥˇㄏㄜˊ(grades[name]) ㄔㄨˊ ㄔㄤˊㄉㄨˋ(grades[name])
+    ㄗˋㄔㄨㄢˋ grade ㄕㄜˋㄨㄟˊ "F"
+    ㄖㄨˊㄍㄨㄛˇ avg ㄉㄚˋㄩˊㄉㄥˇㄩˊ 90 ㄐㄧㄡˋ
+        grade ㄕㄜˋㄨㄟˊ "A"
+    ㄈㄡˇㄗㄜˊ
+        ㄖㄨˊㄍㄨㄛˇ avg ㄉㄚˋㄩˊㄉㄥˇㄩˊ 60 ㄐㄧㄡˋ
+            grade ㄕㄜˋㄨㄟˊ "B"
+        ㄐㄧㄝˊㄕㄨˋ
+    ㄐㄧㄝˊㄕㄨˋ
+    ㄐㄧㄚㄖㄨˋ(letters, grade)
+    ㄧㄣˋㄔㄨ name, "average", avg, "grade", grade
+    ㄖㄨˊㄍㄨㄛˇ grade ㄉㄥˇㄩˊ "F" ㄐㄧㄡˋ
+        ㄐㄧㄚㄖㄨˋ(retake, name)
+    ㄐㄧㄝˊㄕㄨˋ
+    ㄖㄨˊㄍㄨㄛˇ avg ㄉㄚˋㄩˊ best_avg ㄐㄧㄡˋ
+        best_avg ㄕㄜˋㄨㄟˊ avg
+        top_student ㄕㄜˋㄨㄟˊ name
+    ㄐㄧㄝˊㄕㄨˋ
+ㄐㄧㄝˊㄕㄨˋ
+ㄧㄣˋㄔㄨ "-------------------------"
+ㄧㄣˋㄔㄨ "grades given:", letters
+ㄧㄣˋㄔㄨ "top student:", top_student, best_avg
+ㄧㄣˋㄔㄨ "retake:", retake
+
+ㄓㄨˋ while loop: count down the days until the retake exam
+ㄓㄥˇㄕㄨˋ days ㄕㄜˋㄨㄟˊ 3
+ㄉㄤ days ㄉㄚˋㄩˊ 0 ㄕˊ
+    ㄧㄣˋㄔㄨ days, "day(s) until the retake"
+    days ㄕㄜˋㄨㄟˊ days ㄐㄧㄢˇ 1
+ㄐㄧㄝˊㄕㄨˋ
+ㄧㄣˋㄔㄨ "Good luck!"

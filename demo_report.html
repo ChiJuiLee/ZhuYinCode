@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>ZhuYinCode Demo</title>
+<style>
+body{font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif;background:#f4f6f3;margin:0;padding:32px;color:#222}
+h1{margin:0 0 24px;font-size:32px}
+section{background:#fff;border-radius:12px;padding:20px 24px;margin:0 auto 28px;max-width:1150px;box-shadow:0 2px 8px #0001}
+h2{margin:0 0 14px;font-size:22px}
+.pair{display:grid;grid-template-columns:3fr 2fr;gap:18px} .pair>div{display:flex;flex-direction:column}
+.label{font-weight:bold;color:#4a7c59;margin-bottom:6px}
+pre{margin:0;padding:14px 16px;border-radius:8px;font-size:17px;line-height:1.6;white-space:pre-wrap;
+font-family:"Consolas","Microsoft JhengHei",monospace;background:#1e2229;color:#e6e6e6;box-sizing:border-box;flex:1}
+.ln{display:inline-block;width:2em;color:#6b7280;user-select:none}
+.kw{color:#7cc4ff;font-weight:bold} .st{color:#a5d68a} .cm{color:#7f8790;font-style:italic}
+.out{background:#11161c;color:#d8f5d0} .err{color:#ff8a80}
+</style></head><body>
+<h1>ZhuYinCode — Test Input / Output</h1>
+
+<section>
+  <h2>Example 1: Hello World + Variables</h2>
+  <div class="pair">
+    <div><div class="label">Input Code</div><pre class="code"><span class="ln">1</span><span class="cm">ㄓㄨˋ Example 1: Hello World + Variables</span>
+<span class="ln">2</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> <span class="st">&quot;Hello World!&quot;</span>
+<span class="ln">3</span><span class="kw" title="int">ㄓㄥˇㄕㄨˋ</span> x <span class="kw" title="assign">ㄕㄜˋㄨㄟˊ</span> 10
+<span class="ln">4</span><span class="kw" title="float">ㄒㄧㄠˇㄕㄨˋ</span> pi <span class="kw" title="assign">ㄕㄜˋㄨㄟˊ</span> 3.14
+<span class="ln">5</span><span class="kw" title="string">ㄗˋㄔㄨㄢˋ</span> name <span class="kw" title="assign">ㄕㄜˋㄨㄟˊ</span> <span class="st">&quot;ZhuYinCode&quot;</span>
+<span class="ln">6</span><span class="kw" title="bool">ㄅㄨˋㄌㄧㄣˊ</span> ok <span class="kw" title="assign">ㄕㄜˋㄨㄟˊ</span> <span class="kw" title="true">ㄓㄣ</span>
+<span class="ln">7</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> x, pi, name, ok</pre></div>
+    <div><div class="label">Output</div><pre class="out"><span class="">&gt;&gt; Hello World!</span>
+<span class="">&gt;&gt; 10 3.14 ZhuYinCode true</span></pre></div>
+  </div>
+</section>
+<section>
+  <h2>Example 2: Basic Arithmetic</h2>
+  <div class="pair">
+    <div><div class="label">Input Code</div><pre class="code"><span class="ln">1</span><span class="cm">ㄓㄨˋ Example 2: Basic Arithmetic</span>
+<span class="ln">2</span><span class="kw" title="int">ㄓㄥˇㄕㄨˋ</span> x <span class="kw" title="assign">ㄕㄜˋㄨㄟˊ</span> 10
+<span class="ln">3</span><span class="kw" title="int">ㄓㄥˇㄕㄨˋ</span> y <span class="kw" title="assign">ㄕㄜˋㄨㄟˊ</span> 5
+<span class="ln">4</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> x <span class="kw" title="plus">ㄐㄧㄚ</span> y
+<span class="ln">5</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> x <span class="kw" title="minus">ㄐㄧㄢˇ</span> y
+<span class="ln">6</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> x <span class="kw" title="times">ㄔㄥˊ</span> y
+<span class="ln">7</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> x <span class="kw" title="divide">ㄔㄨˊ</span> 4
+<span class="ln">8</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> x <span class="kw" title="mod">ㄩˊㄕㄨˋ</span> 3
+<span class="ln">9</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> (x <span class="kw" title="plus">ㄐㄧㄚ</span> y) <span class="kw" title="times">ㄔㄥˊ</span> 2</pre></div>
+    <div><div class="label">Output</div><pre class="out"><span class="">&gt;&gt; 15</span>
+<span class="">&gt;&gt; 5</span>
+<span class="">&gt;&gt; 50</span>
+<span class="">&gt;&gt; 2.5</span>
+<span class="">&gt;&gt; 1</span>
+<span class="">&gt;&gt; 30</span></pre></div>
+  </div>
+</section>
+<section>
+  <h2>Example 3: If / Then / Else (nested)</h2>
+  <div class="pair">
+    <div><div class="label">Input Code</div><pre class="code"><span class="ln">1</span><span class="cm">ㄓㄨˋ Example 3: If / Then / Else (nested)</span>
+<span class="ln">2</span><span class="kw" title="int">ㄓㄥˇㄕㄨˋ</span> score <span class="kw" title="assign">ㄕㄜˋㄨㄟˊ</span> 85
+<span class="ln">3</span><span class="kw" title="if">ㄖㄨˊㄍㄨㄛˇ</span> score <span class="kw" title="greater or equal">ㄉㄚˋㄩˊㄉㄥˇㄩˊ</span> 60 <span class="kw" title="then">ㄐㄧㄡˋ</span>
+<span class="ln">4</span>    <span class="kw" title="print">ㄧㄣˋㄔㄨ</span> <span class="st">&quot;pass&quot;</span>
+<span class="ln">5</span>    <span class="kw" title="if">ㄖㄨˊㄍㄨㄛˇ</span> score <span class="kw" title="greater or equal">ㄉㄚˋㄩˊㄉㄥˇㄩˊ</span> 90 <span class="kw" title="then">ㄐㄧㄡˋ</span>
+<span class="ln">6</span>        <span class="kw" title="print">ㄧㄣˋㄔㄨ</span> <span class="st">&quot;excellent&quot;</span>
+<span class="ln">7</span>    <span class="kw" title="else">ㄈㄡˇㄗㄜˊ</span>
+<span class="ln">8</span>        <span class="kw" title="print">ㄧㄣˋㄔㄨ</span> <span class="st">&quot;good&quot;</span>
+<span class="ln">9</span>    <span class="kw" title="end">ㄐㄧㄝˊㄕㄨˋ</span>
+<span class="ln">10</span><span class="kw" title="else">ㄈㄡˇㄗㄜˊ</span>
+<span class="ln">11</span>    <span class="kw" title="print">ㄧㄣˋㄔㄨ</span> <span class="st">&quot;fail&quot;</span>
+<span class="ln">12</span><span class="kw" title="end">ㄐㄧㄝˊㄕㄨˋ</span></pre></div>
+    <div><div class="label">Output</div><pre class="out"><span class="">&gt;&gt; pass</span>
+<span class="">&gt;&gt; good</span></pre></div>
+  </div>
+</section>
+<section>
+  <h2>Example 4: While Loop</h2>
+  <div class="pair">
+    <div><div class="label">Input Code</div><pre class="code"><span class="ln">1</span><span class="cm">ㄓㄨˋ Example 4: While Loop</span>
+<span class="ln">2</span><span class="kw" title="int">ㄓㄥˇㄕㄨˋ</span> i <span class="kw" title="assign">ㄕㄜˋㄨㄟˊ</span> 3
+<span class="ln">3</span><span class="kw" title="while">ㄉㄤ</span> i <span class="kw" title="greater than">ㄉㄚˋㄩˊ</span> 0 <span class="kw" title="do">ㄕˊ</span>
+<span class="ln">4</span>    <span class="kw" title="print">ㄧㄣˋㄔㄨ</span> i
+<span class="ln">5</span>    i <span class="kw" title="assign">ㄕㄜˋㄨㄟˊ</span> i <span class="kw" title="minus">ㄐㄧㄢˇ</span> 1
+<span class="ln">6</span><span class="kw" title="end">ㄐㄧㄝˊㄕㄨˋ</span>
+<span class="ln">7</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> <span class="st">&quot;Liftoff!&quot;</span></pre></div>
+    <div><div class="label">Output</div><pre class="out"><span class="">&gt;&gt; 3</span>
+<span class="">&gt;&gt; 2</span>
+<span class="">&gt;&gt; 1</span>
+<span class="">&gt;&gt; Liftoff!</span></pre></div>
+  </div>
+</section>
+<section>
+  <h2>Example 5: For Loop - odd numbers from 1 to 5</h2>
+  <div class="pair">
+    <div><div class="label">Input Code</div><pre class="code"><span class="ln">1</span><span class="cm">ㄓㄨˋ Example 5: For Loop - odd numbers from 1 to 5</span>
+<span class="ln">2</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> <span class="st">&quot;Filtering Odd Numbers (1~5):&quot;</span>
+<span class="ln">3</span><span class="kw" title="for">ㄘㄨㄥˊ</span> i <span class="kw" title="assign">ㄕㄜˋㄨㄟˊ</span> 1 <span class="kw" title="to">ㄉㄠˋ</span> 5
+<span class="ln">4</span>    <span class="kw" title="if">ㄖㄨˊㄍㄨㄛˇ</span> i <span class="kw" title="mod">ㄩˊㄕㄨˋ</span> 2 <span class="kw" title="equal">ㄉㄥˇㄩˊ</span> 1 <span class="kw" title="then">ㄐㄧㄡˋ</span>
+<span class="ln">5</span>        <span class="kw" title="print">ㄧㄣˋㄔㄨ</span> <span class="st">&quot;Odd Number Found:&quot;</span>, i
+<span class="ln">6</span>    <span class="kw" title="end">ㄐㄧㄝˊㄕㄨˋ</span>
+<span class="ln">7</span><span class="kw" title="end">ㄐㄧㄝˊㄕㄨˋ</span></pre></div>
+    <div><div class="label">Output</div><pre class="out"><span class="">&gt;&gt; Filtering Odd Numbers (1~5):</span>
+<span class="">&gt;&gt; Odd Number Found: 1</span>
+<span class="">&gt;&gt; Odd Number Found: 3</span>
+<span class="">&gt;&gt; Odd Number Found: 5</span></pre></div>
+  </div>
+</section>
+<section>
+  <h2>Example 6: Comments (line, end-of-line, block)</h2>
+  <div class="pair">
+    <div><div class="label">Input Code</div><pre class="code"><span class="ln">1</span><span class="cm">ㄓㄨˋ Example 6: Comments (line, end-of-line, block)</span>
+<span class="ln">2</span><span class="cm">ㄓㄨˋㄎㄞ</span>
+<span class="ln">3</span><span class="cm">    Block comment: nothing in here runs</span>
+<span class="ln">4</span><span class="cm">    ㄧㄣˋㄔㄨ &quot;you cannot see me&quot;</span>
+<span class="ln">5</span><span class="cm">ㄓㄨˋㄍㄨㄢ</span>
+<span class="ln">6</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> <span class="st">&quot;you can see me&quot;</span>    <span class="cm">ㄓㄨˋ end-of-line comment</span></pre></div>
+    <div><div class="label">Output</div><pre class="out"><span class="">&gt;&gt; you can see me</span></pre></div>
+  </div>
+</section>
+<section>
+  <h2>Example 7 (new feature): Array (list)</h2>
+  <div class="pair">
+    <div><div class="label">Input Code</div><pre class="code"><span class="ln">1</span><span class="cm">ㄓㄨˋ Example 7 (new feature): Array (list)</span>
+<span class="ln">2</span><span class="kw" title="list">ㄌㄧㄝˋㄅㄧㄠˇ</span> scores <span class="kw" title="assign">ㄕㄜˋㄨㄟˊ</span> [88, 92, 75]
+<span class="ln">3</span><span class="kw" title="append">ㄐㄧㄚㄖㄨˋ</span>(scores, 100)
+<span class="ln">4</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> scores
+<span class="ln">5</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> <span class="st">&quot;First:&quot;</span>, scores[0]
+<span class="ln">6</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> <span class="st">&quot;Sorted:&quot;</span>, <span class="kw" title="sort">ㄆㄞˊㄒㄩˋ</span>(scores)
+<span class="ln">7</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> <span class="st">&quot;Sum:&quot;</span>, <span class="kw" title="sum">ㄗㄨㄥˇㄏㄜˊ</span>(scores)</pre></div>
+    <div><div class="label">Output</div><pre class="out"><span class="">&gt;&gt; [88, 92, 75, 100]</span>
+<span class="">&gt;&gt; First: 88</span>
+<span class="">&gt;&gt; Sorted: [75, 88, 92, 100]</span>
+<span class="">&gt;&gt; Sum: 355</span></pre></div>
+  </div>
+</section>
+<section>
+  <h2>Example 8 (new feature): Dictionary</h2>
+  <div class="pair">
+    <div><div class="label">Input Code</div><pre class="code"><span class="ln">1</span><span class="cm">ㄓㄨˋ Example 8 (new feature): Dictionary</span>
+<span class="ln">2</span><span class="kw" title="dict">ㄗˋㄉㄧㄢˇ</span> prices <span class="kw" title="assign">ㄕㄜˋㄨㄟˊ</span> {<span class="st">&quot;bubble tea&quot;</span>: 60, <span class="st">&quot;black tea&quot;</span>: 30}
+<span class="ln">3</span>prices[<span class="st">&quot;green tea&quot;</span>] <span class="kw" title="assign">ㄕㄜˋㄨㄟˊ</span> 25
+<span class="ln">4</span>prices[<span class="st">&quot;bubble tea&quot;</span>] <span class="kw" title="assign">ㄕㄜˋㄨㄟˊ</span> prices[<span class="st">&quot;bubble tea&quot;</span>] <span class="kw" title="plus">ㄐㄧㄚ</span> 5
+<span class="ln">5</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> prices
+<span class="ln">6</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> <span class="st">&quot;Has black tea?&quot;</span>, prices <span class="kw" title="contains">ㄅㄠㄏㄢˊ</span> <span class="st">&quot;black tea&quot;</span>
+<span class="ln">7</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> <span class="st">&quot;Menu:&quot;</span>, <span class="kw" title="keys">ㄐㄧㄢˋ</span>(prices)</pre></div>
+    <div><div class="label">Output</div><pre class="out"><span class="">&gt;&gt; {&quot;bubble tea&quot;: 65, &quot;black tea&quot;: 30, &quot;green tea&quot;: 25}</span>
+<span class="">&gt;&gt; Has black tea? true</span>
+<span class="">&gt;&gt; Menu: [&quot;bubble tea&quot;, &quot;black tea&quot;, &quot;green tea&quot;]</span></pre></div>
+  </div>
+</section>
+<section>
+  <h2>Example 9 (new feature): Set - no duplicates</h2>
+  <div class="pair">
+    <div><div class="label">Input Code</div><pre class="code"><span class="ln">1</span><span class="cm">ㄓㄨˋ Example 9 (new feature): Set - no duplicates</span>
+<span class="ln">2</span><span class="kw" title="set">ㄐㄧˊㄏㄜˊ</span> tags <span class="kw" title="assign">ㄕㄜˋㄨㄟˊ</span> [<span class="st">&quot;red&quot;</span>, <span class="st">&quot;blue&quot;</span>, <span class="st">&quot;red&quot;</span>, <span class="st">&quot;green&quot;</span>, <span class="st">&quot;blue&quot;</span>]
+<span class="ln">3</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> tags, <span class="st">&quot;size:&quot;</span>, <span class="kw" title="length">ㄔㄤˊㄉㄨˋ</span>(tags)
+<span class="ln">4</span><span class="kw" title="append">ㄐㄧㄚㄖㄨˋ</span>(tags, <span class="st">&quot;red&quot;</span>)
+<span class="ln">5</span><span class="kw" title="append">ㄐㄧㄚㄖㄨˋ</span>(tags, <span class="st">&quot;pink&quot;</span>)
+<span class="ln">6</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> tags
+<span class="ln">7</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> <span class="st">&quot;has blue?&quot;</span>, tags <span class="kw" title="contains">ㄅㄠㄏㄢˊ</span> <span class="st">&quot;blue&quot;</span>
+<span class="ln">8</span><span class="kw" title="set">ㄐㄧˊㄏㄜˊ</span> a <span class="kw" title="assign">ㄕㄜˋㄨㄟˊ</span> {1, 2, 3}
+<span class="ln">9</span><span class="kw" title="set">ㄐㄧˊㄏㄜˊ</span> b <span class="kw" title="assign">ㄕㄜˋㄨㄟˊ</span> {2, 3, 4}
+<span class="ln">10</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> <span class="st">&quot;union:&quot;</span>, a <span class="kw" title="plus">ㄐㄧㄚ</span> b
+<span class="ln">11</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> <span class="st">&quot;intersection:&quot;</span>, a <span class="kw" title="times">ㄔㄥˊ</span> b
+<span class="ln">12</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> <span class="st">&quot;difference:&quot;</span>, a <span class="kw" title="minus">ㄐㄧㄢˇ</span> b</pre></div>
+    <div><div class="label">Output</div><pre class="out"><span class="">&gt;&gt; {&quot;blue&quot;, &quot;green&quot;, &quot;red&quot;} size: 3</span>
+<span class="">&gt;&gt; {&quot;blue&quot;, &quot;green&quot;, &quot;pink&quot;, &quot;red&quot;}</span>
+<span class="">&gt;&gt; has blue? true</span>
+<span class="">&gt;&gt; union: {1, 2, 3, 4}</span>
+<span class="">&gt;&gt; intersection: {2, 3}</span>
+<span class="">&gt;&gt; difference: {1}</span></pre></div>
+  </div>
+</section>
+<section>
+  <h2>Example 10 (new syntax): the tone changes the meaning</h2>
+  <div class="pair">
+    <div><div class="label">Input Code</div><pre class="code"><span class="ln">1</span><span class="cm">ㄓㄨˋ Example 10 (new syntax): the tone changes the meaning</span>
+<span class="ln">2</span><span class="cm">ㄓㄨˋ ㄐㄧㄚ = plus        ㄐㄧㄚˇ = false</span>
+<span class="ln">3</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> 3 <span class="kw" title="plus">ㄐㄧㄚ</span> 4
+<span class="ln">4</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> <span class="kw" title="false">ㄐㄧㄚˇ</span>
+<span class="ln">5</span><span class="cm">ㄓㄨˋ ㄐㄧㄢˇ = minus       ㄐㄧㄢˋ = keys of a dict</span>
+<span class="ln">6</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> 10 <span class="kw" title="minus">ㄐㄧㄢˇ</span> 3
+<span class="ln">7</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> <span class="kw" title="keys">ㄐㄧㄢˋ</span>({<span class="st">&quot;a&quot;</span>: 1, <span class="st">&quot;b&quot;</span>: 2})
+<span class="ln">8</span><span class="cm">ㄓㄨˋ ㄕㄜˋㄨㄟˊ = assign   ㄉㄥˇㄩˊ = equal (compare)</span>
+<span class="ln">9</span><span class="kw" title="int">ㄓㄥˇㄕㄨˋ</span> x <span class="kw" title="assign">ㄕㄜˋㄨㄟˊ</span> 5
+<span class="ln">10</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> x <span class="kw" title="equal">ㄉㄥˇㄩˊ</span> 5</pre></div>
+    <div><div class="label">Output</div><pre class="out"><span class="">&gt;&gt; 7</span>
+<span class="">&gt;&gt; false</span>
+<span class="">&gt;&gt; 7</span>
+<span class="">&gt;&gt; [&quot;a&quot;, &quot;b&quot;]</span>
+<span class="">&gt;&gt; true</span></pre></div>
+  </div>
+</section>
+<section>
+  <h2>Example 11 (new feature): wrong tone -&gt; the compiler suggests a fix</h2>
+  <div class="pair">
+    <div><div class="label">Input Code</div><pre class="code"><span class="ln">1</span><span class="cm">ㄓㄨˋ Example 11 (new feature): wrong tone -&gt; the compiler suggests a fix</span>
+<span class="ln">2</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> <span class="st">&quot;this line is fine&quot;</span>
+<span class="ln">3</span>ㄧㄣˋㄔㄨˋ <span class="st">&quot;print typed with the wrong tone&quot;</span></pre></div>
+    <div><div class="label">Output</div><pre class="out"><span class="err">&gt;&gt; ✘ Syntax Error (line 3): unknown word &quot;ㄧㄣˋㄔㄨˋ&quot;. Did you mean ㄧㄣˋㄔㄨ (print)? Check the tone!</span>
+<span class="">&gt;&gt;     3 | ㄧㄣˋㄔㄨˋ &quot;print typed with the wrong tone&quot;</span></pre></div>
+  </div>
+</section>
+<section>
+  <h2>Example 12 (new feature): full-width symbols from a Zhuyin keyboard also work</h2>
+  <div class="pair">
+    <div><div class="label">Input Code</div><pre class="code"><span class="ln">1</span><span class="cm">ㄓㄨˋ Example 12 (new feature): full-width symbols from a Zhuyin keyboard also work</span>
+<span class="ln">2</span><span class="kw" title="list">ㄌㄧㄝˋㄅㄧㄠˇ</span> nums <span class="kw" title="assign">ㄕㄜˋㄨㄟˊ</span> ［1，2，3］
+<span class="ln">3</span><span class="kw" title="print">ㄧㄣˋㄔㄨ</span> <span class="st">&quot;sum is&quot;</span>，（nums［0］ <span class="kw" title="plus">ㄐㄧㄚ</span> nums［2］） <span class="kw" title="times">ㄔㄥˊ</span> ２</pre></div>
+    <div><div class="label">Output</div><pre class="out"><span class="">&gt;&gt; sum is 8</span></pre></div>
+  </div>
+</section>
+</body></html>

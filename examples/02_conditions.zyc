@@ -1,0 +1,43 @@
+ㄓㄨˋ ===== Example 2: ㄖㄨˊㄍㄨㄛˇ (if) ... ㄐㄧㄡˋ (then) ... ㄈㄡˇㄗㄜˊ (else) ... ㄐㄧㄝˊㄕㄨˋ (end) =====
+
+ㄓㄥˇㄕㄨˋ score ㄕㄜˋㄨㄟˊ 85
+ㄖㄨˊㄍㄨㄛˇ score ㄉㄚˋㄩˊㄉㄥˇㄩˊ 60 ㄐㄧㄡˋ
+    ㄧㄣˋㄔㄨ score, "points: pass"
+ㄈㄡˇㄗㄜˊ
+    ㄧㄣˋㄔㄨ score, "points: fail"
+ㄐㄧㄝˊㄕㄨˋ
+
+ㄓㄨˋ grade A / B / C with nested if
+score ㄕㄜˋㄨㄟˊ 72
+ㄖㄨˊㄍㄨㄛˇ score ㄉㄚˋㄩˊㄉㄥˇㄩˊ 90 ㄐㄧㄡˋ
+    ㄧㄣˋㄔㄨ score, "-> A"
+ㄈㄡˇㄗㄜˊ
+    ㄖㄨˊㄍㄨㄛˇ score ㄉㄚˋㄩˊㄉㄥˇㄩˊ 70 ㄐㄧㄡˋ
+        ㄧㄣˋㄔㄨ score, "-> B"
+    ㄈㄡˇㄗㄜˊ
+        ㄧㄣˋㄔㄨ score, "-> C"
+    ㄐㄧㄝˊㄕㄨˋ
+ㄐㄧㄝˊㄕㄨˋ
+
+ㄓㄨˋ leap year with nested if
+ㄓㄥˇㄕㄨˋ year ㄕㄜˋㄨㄟˊ 2024
+ㄖㄨˊㄍㄨㄛˇ year ㄩˊㄕㄨˋ 4 ㄉㄥˇㄩˊ 0 ㄐㄧㄡˋ
+    ㄖㄨˊㄍㄨㄛˇ year ㄩˊㄕㄨˋ 100 ㄅㄨˋㄉㄥˇㄩˊ 0 ㄐㄧㄡˋ
+        ㄧㄣˋㄔㄨ year, "is a leap year"
+    ㄈㄡˇㄗㄜˊ
+        ㄖㄨˊㄍㄨㄛˇ year ㄩˊㄕㄨˋ 400 ㄉㄥˇㄩˊ 0 ㄐㄧㄡˋ
+            ㄧㄣˋㄔㄨ year, "is a leap year"
+        ㄈㄡˇㄗㄜˊ
+            ㄧㄣˋㄔㄨ year, "is not a leap year"
+        ㄐㄧㄝˊㄕㄨˋ
+    ㄐㄧㄝˊㄕㄨˋ
+ㄈㄡˇㄗㄜˊ
+    ㄧㄣˋㄔㄨ year, "is not a leap year"
+ㄐㄧㄝˊㄕㄨˋ
+
+ㄓㄨˋ comparison words: ㄉㄚˋㄩˊ (>)  ㄒㄧㄠˇㄩˊ (<)  ㄉㄥˇㄩˊ (==)  ㄅㄨˋㄉㄥˇㄩˊ (!=)
+ㄓㄥˇㄕㄨˋ a ㄕㄜˋㄨㄟˊ 7
+ㄓㄥˇㄕㄨˋ b ㄕㄜˋㄨㄟˊ 9
+ㄖㄨˊㄍㄨㄛˇ a ㄒㄧㄠˇㄩˊ b ㄐㄧㄡˋ
+    ㄧㄣˋㄔㄨ "a is less than b"
+ㄐㄧㄝˊㄕㄨˋ

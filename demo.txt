@@ -1,0 +1,84 @@
+ㄓㄨˋ ===== Demo 1: Declare Variables =====
+ㄓㄥˇㄕㄨˋ num ㄕㄜˋㄨㄟˊ 10
+ㄒㄧㄠˇㄕㄨˋ pi ㄕㄜˋㄨㄟˊ 3.14
+ㄗˋㄔㄨㄢˋ name ㄕㄜˋㄨㄟˊ "Amy"
+ㄅㄨˋㄌㄧㄣˊ ok ㄕㄜˋㄨㄟˊ ㄓㄣ
+ㄧㄣˋㄔㄨ num, pi, name, ok
+RUN
+
+ㄓㄨˋ ===== Demo 2: Basic Arithmetic =====
+ㄓㄥˇㄕㄨˋ x ㄕㄜˋㄨㄟˊ 10
+ㄓㄥˇㄕㄨˋ y ㄕㄜˋㄨㄟˊ 4
+ㄧㄣˋㄔㄨ x ㄐㄧㄚ y, x ㄐㄧㄢˇ y, x ㄔㄥˊ y, x ㄔㄨˊ y, x ㄩˊㄕㄨˋ 3
+RUN
+
+ㄓㄨˋ ===== Demo 3: If / Else =====
+ㄓㄥˇㄕㄨˋ score ㄕㄜˋㄨㄟˊ 85
+ㄖㄨˊㄍㄨㄛˇ score ㄉㄚˋㄩˊㄉㄥˇㄩˊ 60 ㄐㄧㄡˋ
+    ㄧㄣˋㄔㄨ "pass"
+ㄈㄡˇㄗㄜˊ
+    ㄧㄣˋㄔㄨ "fail"
+ㄐㄧㄝˊㄕㄨˋ
+RUN
+
+ㄓㄨˋ ===== Demo 4: For / While Loop =====
+ㄘㄨㄥˊ i ㄕㄜˋㄨㄟˊ 1 ㄉㄠˋ 3
+    ㄧㄣˋㄔㄨ "for", i
+ㄐㄧㄝˊㄕㄨˋ
+ㄓㄥˇㄕㄨˋ j ㄕㄜˋㄨㄟˊ 3
+ㄉㄤ j ㄉㄚˋㄩˊ 0 ㄕˊ
+    ㄧㄣˋㄔㄨ "while", j
+    j ㄕㄜˋㄨㄟˊ j ㄐㄧㄢˇ 1
+ㄐㄧㄝˊㄕㄨˋ
+RUN
+
+ㄓㄨˋ ===== Demo 5: Output Statement =====
+ㄓㄥˇㄕㄨˋ age ㄕㄜˋㄨㄟˊ 18
+ㄧㄣˋㄔㄨ "Hello World!"
+ㄧㄣˋㄔㄨ "age:", age
+RUN
+
+ㄓㄨˋ ===== Demo 6: Comments =====
+ㄓㄨˋ line comment
+ㄓㄨˋㄎㄞ block comment
+ㄧㄣˋㄔㄨ "hidden" ㄓㄨˋㄍㄨㄢ
+ㄧㄣˋㄔㄨ "shown"
+RUN
+
+ㄓㄨˋ ===== Demo 7: Tone-Driven Semantics =====
+ㄧㄣˋㄔㄨ 1 ㄐㄧㄚ 1
+ㄧㄣˋㄔㄨ ㄐㄧㄚˇ
+RUN
+
+ㄓㄨˋ ===== Demo 8: Array =====
+ㄌㄧㄝˋㄅㄧㄠˇ a ㄕㄜˋㄨㄟˊ [3, 1, 2]
+ㄐㄧㄚㄖㄨˋ(a, 4)
+ㄧㄣˋㄔㄨ a, a[0], ㄔㄤˊㄉㄨˋ(a)
+ㄧㄣˋㄔㄨ ㄆㄞˊㄒㄩˋ(a)
+RUN
+
+ㄓㄨˋ ===== Demo 9: Dictionary =====
+ㄗˋㄉㄧㄢˇ d ㄕㄜˋㄨㄟˊ {"tea": 30}
+d["milk"] ㄕㄜˋㄨㄟˊ 40
+ㄧㄣˋㄔㄨ d
+ㄧㄣˋㄔㄨ d["tea"], d ㄅㄠㄏㄢˊ "milk"
+RUN
+
+ㄓㄨˋ ===== Demo 10: Set =====
+ㄐㄧˊㄏㄜˊ s ㄕㄜˋㄨㄟˊ [1, 1, 2, 3, 3]
+ㄐㄧㄚㄖㄨˋ(s, 5)
+ㄧㄣˋㄔㄨ s, s ㄅㄠㄏㄢˊ 2
+ㄧㄣˋㄔㄨ s ㄐㄧㄚ {9}, s ㄔㄥˊ {2, 3}
+RUN
+
+ㄓㄨˋ ===== Demo 11: Error - wrong tone =====
+ㄧㄣˋㄔㄨˋ "hi"
+RUN
+
+ㄓㄨˋ ===== Demo 12: Error - division by zero =====
+ㄓㄥˇㄕㄨˋ qty ㄕㄜˋㄨㄟˊ 0
+ㄧㄣˋㄔㄨ "start"
+ㄧㄣˋㄔㄨ 100 ㄔㄨˊ qty
+RUN
+
+EXIT

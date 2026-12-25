@@ -1,0 +1,7 @@
+ㄓㄨˋ Example 8 (new feature): Dictionary
+ㄗˋㄉㄧㄢˇ prices ㄕㄜˋㄨㄟˊ {"bubble tea": 60, "black tea": 30}
+prices["green tea"] ㄕㄜˋㄨㄟˊ 25
+prices["bubble tea"] ㄕㄜˋㄨㄟˊ prices["bubble tea"] ㄐㄧㄚ 5
+ㄧㄣˋㄔㄨ prices
+ㄧㄣˋㄔㄨ "Has black tea?", prices ㄅㄠㄏㄢˊ "black tea"
+ㄧㄣˋㄔㄨ "Menu:", ㄐㄧㄢˋ(prices)

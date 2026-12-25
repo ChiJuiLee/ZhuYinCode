@@ -1,0 +1,3 @@
+ㄓㄨˋ Error example 6 (stage 3, runtime): key not in the dictionary
+ㄗˋㄉㄧㄢˇ phone_book ㄕㄜˋㄨㄟˊ {"Alice": "0912"}
+ㄧㄣˋㄔㄨ phone_book["Bob"]

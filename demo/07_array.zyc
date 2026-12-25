@@ -1,0 +1,7 @@
+ㄓㄨˋ Example 7 (new feature): Array (list)
+ㄌㄧㄝˋㄅㄧㄠˇ scores ㄕㄜˋㄨㄟˊ [88, 92, 75]
+ㄐㄧㄚㄖㄨˋ(scores, 100)
+ㄧㄣˋㄔㄨ scores
+ㄧㄣˋㄔㄨ "First:", scores[0]
+ㄧㄣˋㄔㄨ "Sorted:", ㄆㄞˊㄒㄩˋ(scores)
+ㄧㄣˋㄔㄨ "Sum:", ㄗㄨㄥˇㄏㄜˊ(scores)
